@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "as_of": "2026-12-08",
-  "updated_at": "2026-12-08T02:19:46+00:00",
+  "updated_at": "2026-12-08T18:48:49+00:00",
   "window_days": 90,
   "repositories": {
     "caption-club": {
@@ -3876,9 +3876,9 @@
       ]
     },
     "relay-room": {
-      "head": "ffc67c91689c5572c355ba9ec0eff4ac921ae98c",
+      "head": "1ee5b39dc8b2e527c6e9a81e4531b01fe7cb9a75",
       "branch": "main",
-      "total_commits": 14,
+      "total_commits": 17,
       "files": [
         {
           "path": ".github/workflows/ci.yml",
@@ -3887,6 +3887,10 @@
         {
           "path": ".gitignore",
           "size": 818
+        },
+        {
+          "path": "ARCHITECTURE.md",
+          "size": 2904
         },
         {
           "path": "Cargo.toml",
@@ -3913,24 +3917,28 @@
           "size": 202
         },
         {
-          "path": "src/main.rs",
-          "size": 6632
+          "path": "src/application/ports.rs",
+          "size": 1289
         },
         {
-          "path": "src/model.rs",
+          "path": "src/application/room.rs",
+          "size": 16251
+        },
+        {
+          "path": "src/domain/model.rs",
           "size": 8047
         },
         {
-          "path": "src/room.rs",
-          "size": 14890
-        },
-        {
-          "path": "src/startup.rs",
+          "path": "src/infrastructure/startup.rs",
           "size": 1693
         },
         {
-          "path": "src/storage.rs",
-          "size": 9507
+          "path": "src/infrastructure/storage.rs",
+          "size": 8910
+        },
+        {
+          "path": "src/main.rs",
+          "size": 6821
         },
         {
           "path": "tests/diagnostics.py",
@@ -3966,6 +3974,18 @@
         }
       ],
       "commits": [
+        {
+          "sha": "1ee5b39dc8b2e527c6e9a81e4531b01fe7cb9a75",
+          "date": "2026-12-08T11:21:59Z"
+        },
+        {
+          "sha": "3a54bf19665195f74b89eb634ca98eaf46a7698d",
+          "date": "2026-12-08T11:21:30Z"
+        },
+        {
+          "sha": "12097dbad1b60e264418f9dd18f16770d8308c49",
+          "date": "2026-12-08T11:18:33Z"
+        },
         {
           "sha": "ffc67c91689c5572c355ba9ec0eff4ac921ae98c",
           "date": "2026-11-06T01:13:18Z"
@@ -4263,9 +4283,9 @@
       ]
     },
     "den9911": {
-      "head": "6755c298254e023554bd37891d9b210348a01b86",
+      "head": "ec362bf8395ad17f93a29d35fe27a15e4fce1af2",
       "branch": "main",
-      "total_commits": 78,
+      "total_commits": 79,
       "files": [
         {
           "path": ".github/workflows/profile-visuals.yml",
@@ -4409,7 +4429,7 @@
         },
         {
           "path": "docs/activity.json",
-          "size": 35410
+          "size": 35779
         },
         {
           "path": "docs/assets/DEVICON-LICENSE",
@@ -4725,7 +4745,7 @@
         },
         {
           "path": "profile/data.json",
-          "size": 123399
+          "size": 123768
         },
         {
           "path": "profile/refresh.py",
@@ -4745,6 +4765,10 @@
         }
       ],
       "commits": [
+        {
+          "sha": "ec362bf8395ad17f93a29d35fe27a15e4fce1af2",
+          "date": "2026-12-08T02:20:11Z"
+        },
         {
           "sha": "6755c298254e023554bd37891d9b210348a01b86",
           "date": "2026-12-07T08:37:29Z"
