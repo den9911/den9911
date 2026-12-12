@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "as_of": "2026-12-11",
-  "updated_at": "2026-12-11T15:25:45+00:00",
+  "as_of": "2026-12-12",
+  "updated_at": "2026-12-12T09:46:28+00:00",
   "window_days": 90,
   "repositories": {
     "caption-club": {
@@ -1854,9 +1854,9 @@
       ]
     },
     "crowd-decides": {
-      "head": "9da5e16c916ba8b469671763e1cd5a376dcf2b46",
+      "head": "c3976226dbe593d457af27cd91d0651cf8b51fb6",
       "branch": "main",
-      "total_commits": 53,
+      "total_commits": 58,
       "files": [
         {
           "path": ".dockerignore",
@@ -1872,7 +1872,7 @@
         },
         {
           "path": ".github/workflows/verify.yml",
-          "size": 1552
+          "size": 1577
         },
         {
           "path": ".gitignore",
@@ -1908,7 +1908,7 @@
         },
         {
           "path": "i18n/catalog.tsv",
-          "size": 56209
+          "size": 56262
         },
         {
           "path": "index.html",
@@ -1960,7 +1960,7 @@
         },
         {
           "path": "public/decide/app.js",
-          "size": 31544
+          "size": 31359
         },
         {
           "path": "public/decide/draft.js",
@@ -1988,7 +1988,7 @@
         },
         {
           "path": "public/locales/en/decide/app.js",
-          "size": 26082
+          "size": 25876
         },
         {
           "path": "public/locales/en/decide/draft.js",
@@ -2044,7 +2044,7 @@
         },
         {
           "path": "public/locales/ru/decide/app.js",
-          "size": 31555
+          "size": 31370
         },
         {
           "path": "public/locales/ru/decide/draft.js",
@@ -2148,11 +2148,15 @@
         },
         {
           "path": "server/index.mjs",
-          "size": 33948
+          "size": 34159
         },
         {
           "path": "server/poll-deadline.mjs",
           "size": 2544
+        },
+        {
+          "path": "server/poll-type.mjs",
+          "size": 935
         },
         {
           "path": "server/project.mjs",
@@ -2168,7 +2172,7 @@
         },
         {
           "path": "server/store.mjs",
-          "size": 5309
+          "size": 5391
         },
         {
           "path": "server/validation.mjs",
@@ -2188,7 +2192,7 @@
         },
         {
           "path": "tests/poll-browser-closed-deadline.mjs",
-          "size": 12240
+          "size": 12284
         },
         {
           "path": "tests/poll-browser-deadline-preferences.mjs",
@@ -2209,6 +2213,10 @@
         {
           "path": "tests/poll-browser-meeting.mjs",
           "size": 7585
+        },
+        {
+          "path": "tests/poll-browser-motion-reconciliation.mjs",
+          "size": 15389
         },
         {
           "path": "tests/poll-browser-multiple-recovery.mjs",
@@ -2233,6 +2241,10 @@
         {
           "path": "tests/poll-browser-transition-acceptance.mjs",
           "size": 9786
+        },
+        {
+          "path": "tests/poll-browser-typed-motion.mjs",
+          "size": 7215
         },
         {
           "path": "tests/poll-close-order.test.mjs",
@@ -2291,6 +2303,10 @@
           "size": 1809
         },
         {
+          "path": "tests/poll-type.test.mjs",
+          "size": 6872
+        },
+        {
           "path": "tests/poll-visibility.test.mjs",
           "size": 5646
         },
@@ -2324,6 +2340,26 @@
         }
       ],
       "commits": [
+        {
+          "sha": "c3976226dbe593d457af27cd91d0651cf8b51fb6",
+          "date": "2026-12-12T08:57:19Z"
+        },
+        {
+          "sha": "4c6231791b61aadc1d1812ccd2c0f344eaf63cfa",
+          "date": "2026-12-12T08:53:47Z"
+        },
+        {
+          "sha": "01701c1681a77886603eb3a061e2bdeb9d5bda1f",
+          "date": "2026-12-11T23:57:23Z"
+        },
+        {
+          "sha": "7d7e5fbb18e270c63476c59b3142a1485220e459",
+          "date": "2026-12-11T23:56:39Z"
+        },
+        {
+          "sha": "9905d32ccbe91cec9574daabda188257c93cace7",
+          "date": "2026-12-11T23:55:34Z"
+        },
         {
           "sha": "9da5e16c916ba8b469671763e1cd5a376dcf2b46",
           "date": "2026-12-10T08:47:33Z"
@@ -4299,9 +4335,9 @@
       ]
     },
     "den9911": {
-      "head": "85e2477fb1c3e048316e578f1991861c25259dbb",
+      "head": "66c1f94f7d19e79b54872bba2a2c323d01fdf302",
       "branch": "main",
-      "total_commits": 83,
+      "total_commits": 84,
       "files": [
         {
           "path": ".github/workflows/profile-visuals.yml",
@@ -4337,19 +4373,19 @@
         },
         {
           "path": "assets/profile/activity-en-dark.svg",
-          "size": 7800
+          "size": 7769
         },
         {
           "path": "assets/profile/activity-en-light.svg",
-          "size": 7800
+          "size": 7769
         },
         {
           "path": "assets/profile/activity-ru-dark.svg",
-          "size": 7970
+          "size": 7939
         },
         {
           "path": "assets/profile/activity-ru-light.svg",
-          "size": 7970
+          "size": 7939
         },
         {
           "path": "assets/profile/intro-en-dark.svg",
@@ -4445,7 +4481,7 @@
         },
         {
           "path": "docs/activity.json",
-          "size": 36886
+          "size": 37009
         },
         {
           "path": "docs/assets/DEVICON-LICENSE",
@@ -4761,7 +4797,7 @@
         },
         {
           "path": "profile/data.json",
-          "size": 125306
+          "size": 125429
         },
         {
           "path": "profile/refresh.py",
@@ -4781,6 +4817,10 @@
         }
       ],
       "commits": [
+        {
+          "sha": "66c1f94f7d19e79b54872bba2a2c323d01fdf302",
+          "date": "2026-12-11T15:26:22Z"
+        },
         {
           "sha": "85e2477fb1c3e048316e578f1991861c25259dbb",
           "date": "2026-12-10T23:09:45Z"

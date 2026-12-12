@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "as_of": "2026-12-11",
-  "updated_at": "2026-12-11T15:25:45+00:00",
+  "as_of": "2026-12-12",
+  "updated_at": "2026-12-12T09:46:28+00:00",
   "window_days": 90,
   "repositories": {
     "caption-club": {
@@ -268,8 +268,28 @@
     },
     "crowd-decides": {
       "branch": "main",
-      "total_commits": 53,
+      "total_commits": 58,
       "commits": [
+        {
+          "sha": "c3976226dbe593d457af27cd91d0651cf8b51fb6",
+          "date": "2026-12-12T08:57:19Z"
+        },
+        {
+          "sha": "4c6231791b61aadc1d1812ccd2c0f344eaf63cfa",
+          "date": "2026-12-12T08:53:47Z"
+        },
+        {
+          "sha": "01701c1681a77886603eb3a061e2bdeb9d5bda1f",
+          "date": "2026-12-11T23:57:23Z"
+        },
+        {
+          "sha": "7d7e5fbb18e270c63476c59b3142a1485220e459",
+          "date": "2026-12-11T23:56:39Z"
+        },
+        {
+          "sha": "9905d32ccbe91cec9574daabda188257c93cace7",
+          "date": "2026-12-11T23:55:34Z"
+        },
         {
           "sha": "9da5e16c916ba8b469671763e1cd5a376dcf2b46",
           "date": "2026-12-10T08:47:33Z"
@@ -910,8 +930,12 @@
     },
     "den9911": {
       "branch": "main",
-      "total_commits": 83,
+      "total_commits": 84,
       "commits": [
+        {
+          "sha": "66c1f94f7d19e79b54872bba2a2c323d01fdf302",
+          "date": "2026-12-11T15:26:22Z"
+        },
         {
           "sha": "85e2477fb1c3e048316e578f1991861c25259dbb",
           "date": "2026-12-10T23:09:45Z"
