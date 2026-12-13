@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "as_of": "2026-12-13",
-  "updated_at": "2026-12-13T19:22:10+00:00",
+  "updated_at": "2026-12-13T20:17:25+00:00",
   "window_days": 90,
   "repositories": {
     "caption-club": {
@@ -4359,13 +4359,17 @@
       ]
     },
     "den9911": {
-      "head": "85db9c07ea39897b269d290f53ca451e045013a3",
+      "head": "cb1a1d940cab5f93d6411833457c59acb231c3f6",
       "branch": "main",
-      "total_commits": 8,
+      "total_commits": 10,
       "files": [
         {
           "path": ".github/workflows/profile-visuals.yml",
-          "size": 1372
+          "size": 1365
+        },
+        {
+          "path": ".nojekyll",
+          "size": 0
         },
         {
           "path": "README.md",
@@ -4377,7 +4381,7 @@
         },
         {
           "path": "SITE.md",
-          "size": 2149
+          "size": 3512
         },
         {
           "path": "assets/DEVICON-LICENSE",
@@ -4397,19 +4401,19 @@
         },
         {
           "path": "assets/profile/activity-en-dark.svg",
-          "size": 7799
+          "size": 7452
         },
         {
           "path": "assets/profile/activity-en-light.svg",
-          "size": 7799
+          "size": 7452
         },
         {
           "path": "assets/profile/activity-ru-dark.svg",
-          "size": 7969
+          "size": 7622
         },
         {
           "path": "assets/profile/activity-ru-light.svg",
-          "size": 7969
+          "size": 7622
         },
         {
           "path": "assets/profile/intro-en-dark.svg",
@@ -4505,7 +4509,7 @@
         },
         {
           "path": "docs/activity.json",
-          "size": 38485
+          "size": 28767
         },
         {
           "path": "docs/assets/DEVICON-LICENSE",
@@ -4609,15 +4613,15 @@
         },
         {
           "path": "docs/index.html",
-          "size": 2131
+          "size": 2287
         },
         {
           "path": "docs/portfolio.css",
-          "size": 13131
+          "size": 14064
         },
         {
           "path": "docs/portfolio.js",
-          "size": 16919
+          "size": 18772
         },
         {
           "path": "docs/preferences-model.js",
@@ -4625,7 +4629,7 @@
         },
         {
           "path": "docs/preferences.js",
-          "size": 490
+          "size": 878
         },
         {
           "path": "experiments/motion-playground/.gitignore",
@@ -4816,12 +4820,16 @@
           "size": 951
         },
         {
+          "path": "index.html",
+          "size": 2307
+        },
+        {
           "path": "profile/README.md",
           "size": 4435
         },
         {
           "path": "profile/data.json",
-          "size": 127573
+          "size": 117855
         },
         {
           "path": "profile/refresh.py",
@@ -4836,11 +4844,23 @@
           "size": 685
         },
         {
+          "path": "profile/tests/preferences.test.mjs",
+          "size": 3493
+        },
+        {
           "path": "profile/tests/test_refresh.py",
           "size": 2563
         }
       ],
       "commits": [
+        {
+          "sha": "cb1a1d940cab5f93d6411833457c59acb231c3f6",
+          "date": "2026-12-13T20:16:53Z"
+        },
+        {
+          "sha": "27a5ff735fe9a376909caa39ea566ba1c566dd09",
+          "date": "2026-12-13T19:22:28Z"
+        },
         {
           "sha": "85db9c07ea39897b269d290f53ca451e045013a3",
           "date": "2026-12-13T19:21:40Z"
