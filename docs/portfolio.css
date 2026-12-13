@@ -38,3 +38,15 @@
  a{text-decoration:underline;overflow-wrap:anywhere}a[href^="https://"]::after{content:" (" attr(href) ")";font:8pt sans-serif;color:#333;overflow-wrap:anywhere}
  .activity-bars{height:100px;break-inside:avoid}.activity-bar{background:#333!important;print-color-adjust:exact}.activity p{overflow-wrap:anywhere}.about>div+div{margin-top:10pt}.about .stack{margin:8pt 0;gap:12pt}footer{display:block;padding:10pt 0;color:#333;font-size:8pt}img{max-width:100%}
 }
+
+/* Developer focus shares the portfolio's theme and spacing. */
+.work-focus{padding:48px 0;border-top:1px solid var(--line)}
+.work-focus h2{font:40px/1.15 Georgia,serif;letter-spacing:-1px;margin:12px 0 28px}
+.focus-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.focus-grid h3{font-size:20px;line-height:1.35;margin-bottom:12px}
+.focus-grid p{font-size:16px;color:var(--muted)}
+.nav nav{flex-wrap:wrap;font-size:14px;row-gap:14px}
+.preference-switch button{font-size:14px}
+.preference-switch [data-preference="language"] span{font-size:13px}
+@media(max-width:700px){.work-focus{padding:34px 0}.work-focus h2{font-size:32px}.focus-grid{grid-template-columns:1fr;gap:24px}.nav nav{gap:16px}.hero h1{overflow-wrap:break-word}}
+@media print{.work-focus{padding:10pt 0}.work-focus h2{font-size:20pt}.focus-grid{display:block}.focus-grid article{margin:10pt 0;break-inside:avoid}.focus-grid p{font-size:10pt}}

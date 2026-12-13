@@ -28,7 +28,7 @@ jobs:
       - name: Test snapshot rules
         run: |
           python3 -m unittest discover -s profile/tests
-          node --test profile/tests/activity.test.mjs
+          node --test profile/tests/*.test.mjs
       - name: Fetch public snapshot and render diagrams
         env:
           GITHUB_TOKEN: ${{ github.token }}
