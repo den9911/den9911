@@ -1,13 +1,13 @@
 {
   "schema": 2,
-  "as_of": "2026-11-02",
-  "updated_at": "2026-11-02T11:55:40.604Z",
+  "as_of": "2026-12-13",
+  "updated_at": "2026-12-13T18:56:04+00:00",
   "window_days": 90,
   "repositories": {
     "caption-club": {
-      "head": "9795e6d86d895311edc64f1fac6b93f62d16f3ff",
+      "head": "9c48eff20325f3dd0e8dbccd9680a8728f84fc0c",
       "branch": "main",
-      "total_commits": 9,
+      "total_commits": 11,
       "files": [
         {
           "path": ".dockerignore",
@@ -39,11 +39,11 @@
         },
         {
           "path": "README.md",
-          "size": 3842
+          "size": 4640
         },
         {
           "path": "README.ru.md",
-          "size": 5444
+          "size": 6242
         },
         {
           "path": "TYPESCRIPT.md",
@@ -59,7 +59,7 @@
         },
         {
           "path": "i18n/catalog.tsv",
-          "size": 39736
+          "size": 41209
         },
         {
           "path": "index.html",
@@ -171,7 +171,7 @@
         },
         {
           "path": "public/locales/en/shared/scenes.js",
-          "size": 4818
+          "size": 5399
         },
         {
           "path": "public/locales/en/shared/ui.js",
@@ -215,7 +215,7 @@
         },
         {
           "path": "public/locales/ru/shared/scenes.js",
-          "size": 4991
+          "size": 6060
         },
         {
           "path": "public/locales/ru/shared/ui.js",
@@ -251,7 +251,7 @@
         },
         {
           "path": "public/shared/scenes.js",
-          "size": 4991
+          "size": 6060
         },
         {
           "path": "public/shared/settings.js",
@@ -271,7 +271,7 @@
         },
         {
           "path": "server/captions.mjs",
-          "size": 2513
+          "size": 2523
         },
         {
           "path": "server/content.mjs",
@@ -279,11 +279,15 @@
         },
         {
           "path": "server/index.mjs",
-          "size": 23281
+          "size": 23992
         },
         {
           "path": "server/project.mjs",
           "size": 37
+        },
+        {
+          "path": "server/startup.mjs",
+          "size": 2573
         },
         {
           "path": "server/store.mjs",
@@ -311,11 +315,15 @@
         },
         {
           "path": "tests/captions.test.mjs",
-          "size": 1287
+          "size": 2157
         },
         {
           "path": "tests/preferences.test.mjs",
           "size": 5322
+        },
+        {
+          "path": "tests/scene-descriptions.test.mjs",
+          "size": 493
         },
         {
           "path": "tests/scenes.test.mjs",
@@ -324,6 +332,10 @@
         {
           "path": "tests/server.test.mjs",
           "size": 17574
+        },
+        {
+          "path": "tests/startup.test.mjs",
+          "size": 1117
         },
         {
           "path": "tests/static.test.mjs",
@@ -335,6 +347,14 @@
         }
       ],
       "commits": [
+        {
+          "sha": "9c48eff20325f3dd0e8dbccd9680a8728f84fc0c",
+          "date": "2026-11-03T19:11:31Z"
+        },
+        {
+          "sha": "d25e95e9f1ef95def5b1f43ad373a4acd426afcb",
+          "date": "2026-11-03T01:09:49Z"
+        },
         {
           "sha": "9795e6d86d895311edc64f1fac6b93f62d16f3ff",
           "date": "2026-11-01T08:52:19Z"
@@ -374,9 +394,9 @@
       ]
     },
     "majority-vote": {
-      "head": "0a8cd025cbdac674ee9ca9dced271af505460494",
+      "head": "4380830a531bad0ba5e5ac9ba14f7c456ddfe19e",
       "branch": "main",
-      "total_commits": 8,
+      "total_commits": 11,
       "files": [
         {
           "path": ".dockerignore",
@@ -404,15 +424,15 @@
         },
         {
           "path": "OPERATIONS.md",
-          "size": 7512
+          "size": 11345
         },
         {
           "path": "README.md",
-          "size": 3706
+          "size": 4846
         },
         {
           "path": "README.ru.md",
-          "size": 5163
+          "size": 6950
         },
         {
           "path": "TYPESCRIPT.md",
@@ -428,7 +448,7 @@
         },
         {
           "path": "i18n/catalog.tsv",
-          "size": 43595
+          "size": 46234
         },
         {
           "path": "index.html",
@@ -500,7 +520,7 @@
         },
         {
           "path": "public/locales/en/majority/app.js",
-          "size": 3211
+          "size": 6218
         },
         {
           "path": "public/locales/en/pages/about/index.html",
@@ -520,11 +540,15 @@
         },
         {
           "path": "public/locales/en/shared/editorial.js",
-          "size": 12688
+          "size": 11488
         },
         {
           "path": "public/locales/en/shared/main.js",
-          "size": 3357
+          "size": 3365
+        },
+        {
+          "path": "public/locales/en/shared/majority-state.js",
+          "size": 1383
         },
         {
           "path": "public/locales/en/shared/project.js",
@@ -536,7 +560,7 @@
         },
         {
           "path": "public/locales/en/shared/ui.js",
-          "size": 8351
+          "size": 8374
         },
         {
           "path": "public/locales/ru/admin/app.js",
@@ -544,7 +568,7 @@
         },
         {
           "path": "public/locales/ru/majority/app.js",
-          "size": 3442
+          "size": 7087
         },
         {
           "path": "public/locales/ru/pages/about/index.html",
@@ -564,11 +588,15 @@
         },
         {
           "path": "public/locales/ru/shared/editorial.js",
-          "size": 16322
+          "size": 13129
         },
         {
           "path": "public/locales/ru/shared/main.js",
-          "size": 3836
+          "size": 3847
+        },
+        {
+          "path": "public/locales/ru/shared/majority-state.js",
+          "size": 1383
         },
         {
           "path": "public/locales/ru/shared/project.js",
@@ -580,11 +608,11 @@
         },
         {
           "path": "public/locales/ru/shared/ui.js",
-          "size": 9291
+          "size": 9314
         },
         {
           "path": "public/majority/app.js",
-          "size": 3431
+          "size": 7065
         },
         {
           "path": "public/majority/index.html",
@@ -596,7 +624,7 @@
         },
         {
           "path": "public/shared/editorial.js",
-          "size": 16322
+          "size": 13129
         },
         {
           "path": "public/shared/favicon.svg",
@@ -604,7 +632,11 @@
         },
         {
           "path": "public/shared/main.js",
-          "size": 3803
+          "size": 3814
+        },
+        {
+          "path": "public/shared/majority-state.js",
+          "size": 1383
         },
         {
           "path": "public/shared/preferences-model.js",
@@ -636,19 +668,39 @@
         },
         {
           "path": "public/shared/ui.js",
-          "size": 9291
+          "size": 9314
         },
         {
           "path": "server/content.mjs",
-          "size": 7760
+          "size": 3142
         },
         {
           "path": "server/index.mjs",
-          "size": 24531
+          "size": 25341
+        },
+        {
+          "path": "server/majority-catalog.mjs",
+          "size": 1886
+        },
+        {
+          "path": "server/majority-legacy-v1.json",
+          "size": 12545
+        },
+        {
+          "path": "server/majority-questions.json",
+          "size": 12545
+        },
+        {
+          "path": "server/majority.mjs",
+          "size": 6769
         },
         {
           "path": "server/project.mjs",
           "size": 38
+        },
+        {
+          "path": "server/startup.mjs",
+          "size": 2573
         },
         {
           "path": "server/store.mjs",
@@ -660,7 +712,7 @@
         },
         {
           "path": "src/contracts.ts",
-          "size": 867
+          "size": 1199
         },
         {
           "path": "src/preferences-model.ts",
@@ -675,12 +727,28 @@
           "size": 3862
         },
         {
+          "path": "tests/fixtures/majority-process.mjs",
+          "size": 559
+        },
+        {
+          "path": "tests/majority-recovery.test.mjs",
+          "size": 6282
+        },
+        {
+          "path": "tests/majority.test.mjs",
+          "size": 9763
+        },
+        {
           "path": "tests/preferences.test.mjs",
           "size": 5322
         },
         {
           "path": "tests/server.test.mjs",
-          "size": 17574
+          "size": 17624
+        },
+        {
+          "path": "tests/startup.test.mjs",
+          "size": 1117
         },
         {
           "path": "tests/static.test.mjs",
@@ -692,6 +760,18 @@
         }
       ],
       "commits": [
+        {
+          "sha": "4380830a531bad0ba5e5ac9ba14f7c456ddfe19e",
+          "date": "2026-11-10T11:36:42Z"
+        },
+        {
+          "sha": "fa600478c4d3d3a6af529a6bc68d661090d8e2c1",
+          "date": "2026-11-09T14:11:30Z"
+        },
+        {
+          "sha": "960e61515b8f80470833964c91b18f5787ba1ece",
+          "date": "2026-11-03T19:11:52Z"
+        },
         {
           "sha": "0a8cd025cbdac674ee9ca9dced271af505460494",
           "date": "2026-10-30T07:36:20Z"
@@ -727,9 +807,9 @@
       ]
     },
     "meme-arena": {
-      "head": "a5895414c1b0d2ffdae918016d22be0c898231a4",
+      "head": "7cfff139f924c8f3db539dd871f605256ad0c7a3",
       "branch": "main",
-      "total_commits": 8,
+      "total_commits": 12,
       "files": [
         {
           "path": ".dockerignore",
@@ -757,15 +837,15 @@
         },
         {
           "path": "OPERATIONS.md",
-          "size": 7512
+          "size": 11065
         },
         {
           "path": "README.md",
-          "size": 3942
+          "size": 5286
         },
         {
           "path": "README.ru.md",
-          "size": 5752
+          "size": 7356
         },
         {
           "path": "TYPESCRIPT.md",
@@ -781,7 +861,7 @@
         },
         {
           "path": "i18n/catalog.tsv",
-          "size": 40936
+          "size": 42199
         },
         {
           "path": "index.html",
@@ -837,7 +917,7 @@
         },
         {
           "path": "public/admin/app.js",
-          "size": 2780
+          "size": 3304
         },
         {
           "path": "public/admin/index.html",
@@ -845,7 +925,7 @@
         },
         {
           "path": "public/arena/app.js",
-          "size": 1790
+          "size": 3061
         },
         {
           "path": "public/arena/index.html",
@@ -857,11 +937,11 @@
         },
         {
           "path": "public/locales/en/admin/app.js",
-          "size": 2519
+          "size": 3019
         },
         {
           "path": "public/locales/en/arena/app.js",
-          "size": 1513
+          "size": 2691
         },
         {
           "path": "public/locales/en/pages/about/index.html",
@@ -881,11 +961,15 @@
         },
         {
           "path": "public/locales/en/shared/editorial.js",
-          "size": 11836
+          "size": 12358
         },
         {
           "path": "public/locales/en/shared/main.js",
           "size": 3357
+        },
+        {
+          "path": "public/locales/en/shared/media-state.js",
+          "size": 2352
         },
         {
           "path": "public/locales/en/shared/project.js",
@@ -897,15 +981,15 @@
         },
         {
           "path": "public/locales/en/shared/ui.js",
-          "size": 8351
+          "size": 8609
         },
         {
           "path": "public/locales/ru/admin/app.js",
-          "size": 2791
+          "size": 3315
         },
         {
           "path": "public/locales/ru/arena/app.js",
-          "size": 1801
+          "size": 3083
         },
         {
           "path": "public/locales/ru/pages/about/index.html",
@@ -925,11 +1009,15 @@
         },
         {
           "path": "public/locales/ru/shared/editorial.js",
-          "size": 14483
+          "size": 15062
         },
         {
           "path": "public/locales/ru/shared/main.js",
           "size": 3836
+        },
+        {
+          "path": "public/locales/ru/shared/media-state.js",
+          "size": 2559
         },
         {
           "path": "public/locales/ru/shared/project.js",
@@ -941,7 +1029,7 @@
         },
         {
           "path": "public/locales/ru/shared/ui.js",
-          "size": 9291
+          "size": 9618
         },
         {
           "path": "public/shared/boot.js",
@@ -949,7 +1037,7 @@
         },
         {
           "path": "public/shared/editorial.js",
-          "size": 14483
+          "size": 15062
         },
         {
           "path": "public/shared/favicon.svg",
@@ -958,6 +1046,10 @@
         {
           "path": "public/shared/main.js",
           "size": 3803
+        },
+        {
+          "path": "public/shared/media-state.js",
+          "size": 2559
         },
         {
           "path": "public/shared/preferences-model.js",
@@ -981,7 +1073,7 @@
         },
         {
           "path": "public/shared/style.css",
-          "size": 14904
+          "size": 15111
         },
         {
           "path": "public/shared/themes.css",
@@ -989,7 +1081,7 @@
         },
         {
           "path": "public/shared/ui.js",
-          "size": 9291
+          "size": 9618
         },
         {
           "path": "server/content.mjs",
@@ -997,15 +1089,23 @@
         },
         {
           "path": "server/index.mjs",
-          "size": 24541
+          "size": 26890
+        },
+        {
+          "path": "server/media.mjs",
+          "size": 1213
         },
         {
           "path": "server/project.mjs",
           "size": 35
         },
         {
+          "path": "server/startup.mjs",
+          "size": 2573
+        },
+        {
           "path": "server/store.mjs",
-          "size": 2830
+          "size": 3435
         },
         {
           "path": "server/validation.mjs",
@@ -1013,7 +1113,7 @@
         },
         {
           "path": "src/contracts.ts",
-          "size": 867
+          "size": 1017
         },
         {
           "path": "src/preferences-model.ts",
@@ -1028,12 +1128,32 @@
           "size": 3862
         },
         {
+          "path": "tests/alt.test.mjs",
+          "size": 2560
+        },
+        {
+          "path": "tests/arena-recovery.test.mjs",
+          "size": 6168
+        },
+        {
+          "path": "tests/fixtures/arena-process.mjs",
+          "size": 556
+        },
+        {
+          "path": "tests/media.test.mjs",
+          "size": 8369
+        },
+        {
           "path": "tests/preferences.test.mjs",
           "size": 5322
         },
         {
           "path": "tests/server.test.mjs",
           "size": 17574
+        },
+        {
+          "path": "tests/startup.test.mjs",
+          "size": 1117
         },
         {
           "path": "tests/static.test.mjs",
@@ -1045,6 +1165,22 @@
         }
       ],
       "commits": [
+        {
+          "sha": "7cfff139f924c8f3db539dd871f605256ad0c7a3",
+          "date": "2026-11-11T10:46:09Z"
+        },
+        {
+          "sha": "4cfd8ef7c2f5b0c1f32f9af1cd17f71f7bbeb778",
+          "date": "2026-11-10T11:48:28Z"
+        },
+        {
+          "sha": "6a533ac86dc7d15e658ca0d9f8dfd07a37df2978",
+          "date": "2026-11-10T11:46:58Z"
+        },
+        {
+          "sha": "e72b209fae304661f41765732c014efddeb4a35a",
+          "date": "2026-11-03T19:11:10Z"
+        },
         {
           "sha": "a5895414c1b0d2ffdae918016d22be0c898231a4",
           "date": "2026-10-30T07:41:56Z"
@@ -1080,9 +1216,9 @@
       ]
     },
     "memory-sketch": {
-      "head": "589304146fb88bce4c1215474cfc1735136e626f",
+      "head": "b15663aab6115e7a3e4104ead9e9bd352a6308b9",
       "branch": "main",
-      "total_commits": 10,
+      "total_commits": 12,
       "files": [
         {
           "path": ".github/workflows/pages.yml",
@@ -1102,11 +1238,11 @@
         },
         {
           "path": "README.md",
-          "size": 3644
+          "size": 4444
         },
         {
           "path": "README.ru.md",
-          "size": 4854
+          "size": 5654
         },
         {
           "path": "TYPESCRIPT.md",
@@ -1122,7 +1258,7 @@
         },
         {
           "path": "i18n/catalog.tsv",
-          "size": 39725
+          "size": 39768
         },
         {
           "path": "ops/check-static.mjs",
@@ -1130,11 +1266,15 @@
         },
         {
           "path": "ops/localize.mjs",
-          "size": 3774
+          "size": 3808
+        },
+        {
+          "path": "ops/offline.mjs",
+          "size": 2418
         },
         {
           "path": "ops/pages.mjs",
-          "size": 1257
+          "size": 1327
         },
         {
           "path": "ops/performance.mjs",
@@ -1158,19 +1298,19 @@
         },
         {
           "path": "package.json",
-          "size": 436
+          "size": 467
         },
         {
           "path": "public/about/index.html",
-          "size": 3000
+          "size": 3048
         },
         {
           "path": "public/index.html",
-          "size": 1699
+          "size": 1747
         },
         {
           "path": "public/locales/en/memory/app.js",
-          "size": 7299
+          "size": 7875
         },
         {
           "path": "public/locales/en/memory/draft.js",
@@ -1182,15 +1322,15 @@
         },
         {
           "path": "public/locales/en/pages/about/index.html",
-          "size": 2183
+          "size": 2231
         },
         {
           "path": "public/locales/en/pages/index.html",
-          "size": 1482
+          "size": 1530
         },
         {
           "path": "public/locales/en/pages/memory/index.html",
-          "size": 1482
+          "size": 1530
         },
         {
           "path": "public/locales/en/shared/editorial.js",
@@ -1199,6 +1339,10 @@
         {
           "path": "public/locales/en/shared/main.js",
           "size": 3357
+        },
+        {
+          "path": "public/locales/en/shared/offline.js",
+          "size": 2930
         },
         {
           "path": "public/locales/en/shared/project.js",
@@ -1214,7 +1358,7 @@
         },
         {
           "path": "public/locales/ru/memory/app.js",
-          "size": 7809
+          "size": 8416
         },
         {
           "path": "public/locales/ru/memory/draft.js",
@@ -1226,15 +1370,15 @@
         },
         {
           "path": "public/locales/ru/pages/about/index.html",
-          "size": 3000
+          "size": 3048
         },
         {
           "path": "public/locales/ru/pages/index.html",
-          "size": 1699
+          "size": 1747
         },
         {
           "path": "public/locales/ru/pages/memory/index.html",
-          "size": 1699
+          "size": 1747
         },
         {
           "path": "public/locales/ru/shared/editorial.js",
@@ -1243,6 +1387,10 @@
         {
           "path": "public/locales/ru/shared/main.js",
           "size": 3836
+        },
+        {
+          "path": "public/locales/ru/shared/offline.js",
+          "size": 2930
         },
         {
           "path": "public/locales/ru/shared/project.js",
@@ -1258,7 +1406,7 @@
         },
         {
           "path": "public/memory/app.js",
-          "size": 7765
+          "size": 8372
         },
         {
           "path": "public/memory/draft.js",
@@ -1270,7 +1418,7 @@
         },
         {
           "path": "public/memory/index.html",
-          "size": 1699
+          "size": 1747
         },
         {
           "path": "public/shared/boot.js",
@@ -1287,6 +1435,10 @@
         {
           "path": "public/shared/main.js",
           "size": 3803
+        },
+        {
+          "path": "public/shared/offline.js",
+          "size": 2930
         },
         {
           "path": "public/shared/preferences-model.js",
@@ -1321,6 +1473,10 @@
           "size": 9291
         },
         {
+          "path": "public/sw.js",
+          "size": 2208
+        },
+        {
           "path": "src/contracts.ts",
           "size": 867
         },
@@ -1350,6 +1506,14 @@
         }
       ],
       "commits": [
+        {
+          "sha": "b15663aab6115e7a3e4104ead9e9bd352a6308b9",
+          "date": "2026-11-03T19:17:02Z"
+        },
+        {
+          "sha": "469b7e9e6f26db7cbcd17d1267c12ae10b579d75",
+          "date": "2026-11-03T19:09:11Z"
+        },
         {
           "sha": "589304146fb88bce4c1215474cfc1735136e626f",
           "date": "2026-11-02T10:49:00Z"
@@ -1393,13 +1557,17 @@
       ]
     },
     "excuse-bureau": {
-      "head": "c4c1e9940766b00c568709555ed97a0d11662478",
+      "head": "19f41e899432c0f92c07b61ae5975ec24c4b253d",
       "branch": "main",
-      "total_commits": 7,
+      "total_commits": 12,
       "files": [
         {
           "path": ".github/workflows/pages.yml",
           "size": 795
+        },
+        {
+          "path": ".github/workflows/verify.yml",
+          "size": 414
         },
         {
           "path": ".gitignore",
@@ -1411,11 +1579,11 @@
         },
         {
           "path": "README.md",
-          "size": 2578
+          "size": 3338
         },
         {
           "path": "README.ru.md",
-          "size": 3606
+          "size": 4434
         },
         {
           "path": "assets/icon.svg",
@@ -1435,11 +1603,15 @@
         },
         {
           "path": "ops/localize.mjs",
-          "size": 3774
+          "size": 3808
+        },
+        {
+          "path": "ops/offline.mjs",
+          "size": 2418
         },
         {
           "path": "ops/pages.mjs",
-          "size": 1257
+          "size": 1327
         },
         {
           "path": "ops/performance.mjs",
@@ -1451,31 +1623,35 @@
         },
         {
           "path": "package.json",
-          "size": 234
+          "size": 265
         },
         {
           "path": "public/about/index.html",
-          "size": 3094
+          "size": 3142
         },
         {
           "path": "public/index.html",
-          "size": 1704
+          "size": 1752
         },
         {
           "path": "public/locales/en/pages/about/index.html",
-          "size": 2243
+          "size": 2291
         },
         {
           "path": "public/locales/en/pages/index.html",
-          "size": 1493
+          "size": 1541
         },
         {
           "path": "public/locales/en/pages/papers/index.html",
-          "size": 1493
+          "size": 1541
         },
         {
           "path": "public/locales/en/papers/app.js",
-          "size": 4869
+          "size": 4894
+        },
+        {
+          "path": "public/locales/en/papers/document-date.js",
+          "size": 495
         },
         {
           "path": "public/locales/en/shared/editorial.js",
@@ -1484,6 +1660,10 @@
         {
           "path": "public/locales/en/shared/main.js",
           "size": 3357
+        },
+        {
+          "path": "public/locales/en/shared/offline.js",
+          "size": 2930
         },
         {
           "path": "public/locales/en/shared/project.js",
@@ -1499,19 +1679,23 @@
         },
         {
           "path": "public/locales/ru/pages/about/index.html",
-          "size": 3094
+          "size": 3142
         },
         {
           "path": "public/locales/ru/pages/index.html",
-          "size": 1704
+          "size": 1752
         },
         {
           "path": "public/locales/ru/pages/papers/index.html",
-          "size": 1704
+          "size": 1752
         },
         {
           "path": "public/locales/ru/papers/app.js",
-          "size": 6264
+          "size": 6289
+        },
+        {
+          "path": "public/locales/ru/papers/document-date.js",
+          "size": 495
         },
         {
           "path": "public/locales/ru/shared/editorial.js",
@@ -1520,6 +1704,10 @@
         {
           "path": "public/locales/ru/shared/main.js",
           "size": 3836
+        },
+        {
+          "path": "public/locales/ru/shared/offline.js",
+          "size": 2930
         },
         {
           "path": "public/locales/ru/shared/project.js",
@@ -1535,11 +1723,15 @@
         },
         {
           "path": "public/papers/app.js",
-          "size": 6253
+          "size": 6267
+        },
+        {
+          "path": "public/papers/document-date.js",
+          "size": 495
         },
         {
           "path": "public/papers/index.html",
-          "size": 1704
+          "size": 1752
         },
         {
           "path": "public/shared/boot.js",
@@ -1556,6 +1748,10 @@
         {
           "path": "public/shared/main.js",
           "size": 3803
+        },
+        {
+          "path": "public/shared/offline.js",
+          "size": 2930
         },
         {
           "path": "public/shared/preferences-model.js",
@@ -1590,6 +1786,14 @@
           "size": 9291
         },
         {
+          "path": "public/sw.js",
+          "size": 2156
+        },
+        {
+          "path": "tests/document-date.test.mjs",
+          "size": 575
+        },
+        {
           "path": "tests/preferences.test.mjs",
           "size": 5245
         },
@@ -1599,6 +1803,26 @@
         }
       ],
       "commits": [
+        {
+          "sha": "19f41e899432c0f92c07b61ae5975ec24c4b253d",
+          "date": "2026-11-03T19:19:43Z"
+        },
+        {
+          "sha": "5c3f3f778474046500903fc94b1ea02adef19227",
+          "date": "2026-11-03T19:17:51Z"
+        },
+        {
+          "sha": "52db4d240181a0f9fcf9899ecf9c88651bde636c",
+          "date": "2026-11-03T19:09:30Z"
+        },
+        {
+          "sha": "10e30ccfdbecd38edfe69d259554866d10e0d085",
+          "date": "2026-11-03T01:17:55Z"
+        },
+        {
+          "sha": "3e62ca6267ade2d813ba0a945678ada2710206aa",
+          "date": "2026-11-03T01:10:04Z"
+        },
         {
           "sha": "c4c1e9940766b00c568709555ed97a0d11662478",
           "date": "2026-10-30T07:37:56Z"
@@ -1630,9 +1854,9 @@
       ]
     },
     "crowd-decides": {
-      "head": "1b75cb03ec645d8f2aa1ddea9c7240299fc796bf",
+      "head": "e4ce274ed32bd345476c3a111ba8c5d0c67b464e",
       "branch": "main",
-      "total_commits": 6,
+      "total_commits": 61,
       "files": [
         {
           "path": ".dockerignore",
@@ -1641,6 +1865,14 @@
         {
           "path": ".env.example",
           "size": 325
+        },
+        {
+          "path": ".github/workflows/browser-smoke.yml",
+          "size": 755
+        },
+        {
+          "path": ".github/workflows/verify.yml",
+          "size": 1614
         },
         {
           "path": ".gitignore",
@@ -1656,15 +1888,15 @@
         },
         {
           "path": "OPERATIONS.md",
-          "size": 7512
+          "size": 52079
         },
         {
           "path": "README.md",
-          "size": 2784
+          "size": 11907
         },
         {
           "path": "README.ru.md",
-          "size": 4246
+          "size": 17339
         },
         {
           "path": "assets/icon.svg",
@@ -1676,7 +1908,7 @@
         },
         {
           "path": "i18n/catalog.tsv",
-          "size": 39692
+          "size": 56262
         },
         {
           "path": "index.html",
@@ -1728,11 +1960,23 @@
         },
         {
           "path": "public/decide/app.js",
-          "size": 4036
+          "size": 31359
+        },
+        {
+          "path": "public/decide/draft.js",
+          "size": 1667
         },
         {
           "path": "public/decide/index.html",
           "size": 1706
+        },
+        {
+          "path": "public/decide/intent.js",
+          "size": 4240
+        },
+        {
+          "path": "public/decide/share.js",
+          "size": 3316
         },
         {
           "path": "public/index.html",
@@ -1744,7 +1988,19 @@
         },
         {
           "path": "public/locales/en/decide/app.js",
-          "size": 3483
+          "size": 25876
+        },
+        {
+          "path": "public/locales/en/decide/draft.js",
+          "size": 1667
+        },
+        {
+          "path": "public/locales/en/decide/intent.js",
+          "size": 4240
+        },
+        {
+          "path": "public/locales/en/decide/share.js",
+          "size": 2960
         },
         {
           "path": "public/locales/en/pages/about/index.html",
@@ -1764,7 +2020,7 @@
         },
         {
           "path": "public/locales/en/shared/editorial.js",
-          "size": 11151
+          "size": 13295
         },
         {
           "path": "public/locales/en/shared/main.js",
@@ -1780,7 +2036,7 @@
         },
         {
           "path": "public/locales/en/shared/ui.js",
-          "size": 8351
+          "size": 8521
         },
         {
           "path": "public/locales/ru/admin/app.js",
@@ -1788,7 +2044,19 @@
         },
         {
           "path": "public/locales/ru/decide/app.js",
-          "size": 4047
+          "size": 31370
+        },
+        {
+          "path": "public/locales/ru/decide/draft.js",
+          "size": 1667
+        },
+        {
+          "path": "public/locales/ru/decide/intent.js",
+          "size": 4240
+        },
+        {
+          "path": "public/locales/ru/decide/share.js",
+          "size": 3316
         },
         {
           "path": "public/locales/ru/pages/about/index.html",
@@ -1808,7 +2076,7 @@
         },
         {
           "path": "public/locales/ru/shared/editorial.js",
-          "size": 13359
+          "size": 15791
         },
         {
           "path": "public/locales/ru/shared/main.js",
@@ -1824,7 +2092,7 @@
         },
         {
           "path": "public/locales/ru/shared/ui.js",
-          "size": 9291
+          "size": 9461
         },
         {
           "path": "public/shared/boot.js",
@@ -1832,7 +2100,7 @@
         },
         {
           "path": "public/shared/editorial.js",
-          "size": 13359
+          "size": 15791
         },
         {
           "path": "public/shared/favicon.svg",
@@ -1860,11 +2128,11 @@
         },
         {
           "path": "public/shared/settings.js",
-          "size": 3852
+          "size": 4086
         },
         {
           "path": "public/shared/style.css",
-          "size": 14904
+          "size": 18047
         },
         {
           "path": "public/shared/themes.css",
@@ -1872,7 +2140,7 @@
         },
         {
           "path": "public/shared/ui.js",
-          "size": 9291
+          "size": 9461
         },
         {
           "path": "server/content.mjs",
@@ -1880,19 +2148,183 @@
         },
         {
           "path": "server/index.mjs",
-          "size": 25061
+          "size": 34247
+        },
+        {
+          "path": "server/poll-ballots.mjs",
+          "size": 3190
+        },
+        {
+          "path": "server/poll-deadline.mjs",
+          "size": 3061
+        },
+        {
+          "path": "server/poll-options.mjs",
+          "size": 3407
+        },
+        {
+          "path": "server/poll-type.mjs",
+          "size": 935
         },
         {
           "path": "server/project.mjs",
           "size": 36
         },
         {
+          "path": "server/session-key.mjs",
+          "size": 2714
+        },
+        {
+          "path": "server/startup.mjs",
+          "size": 2688
+        },
+        {
           "path": "server/store.mjs",
-          "size": 3057
+          "size": 5482
         },
         {
           "path": "server/validation.mjs",
           "size": 3639
+        },
+        {
+          "path": "tests/helpers/poll-process.mjs",
+          "size": 1964
+        },
+        {
+          "path": "tests/helpers/session-process.mjs",
+          "size": 2683
+        },
+        {
+          "path": "tests/poll-access.test.mjs",
+          "size": 2512
+        },
+        {
+          "path": "tests/poll-browser-closed-deadline.mjs",
+          "size": 12284
+        },
+        {
+          "path": "tests/poll-browser-deadline-preferences.mjs",
+          "size": 7376
+        },
+        {
+          "path": "tests/poll-browser-draft-finish.mjs",
+          "size": 5752
+        },
+        {
+          "path": "tests/poll-browser-draft.mjs",
+          "size": 5605
+        },
+        {
+          "path": "tests/poll-browser-form-preview.mjs",
+          "size": 7818
+        },
+        {
+          "path": "tests/poll-browser-meeting.mjs",
+          "size": 7585
+        },
+        {
+          "path": "tests/poll-browser-motion-reconciliation.mjs",
+          "size": 15389
+        },
+        {
+          "path": "tests/poll-browser-multiple-recovery.mjs",
+          "size": 5085
+        },
+        {
+          "path": "tests/poll-browser-published.mjs",
+          "size": 11728
+        },
+        {
+          "path": "tests/poll-browser-result-markers.mjs",
+          "size": 24794
+        },
+        {
+          "path": "tests/poll-browser-share.mjs",
+          "size": 13279
+        },
+        {
+          "path": "tests/poll-browser-smoke.mjs",
+          "size": 5219
+        },
+        {
+          "path": "tests/poll-browser-transition-acceptance.mjs",
+          "size": 9786
+        },
+        {
+          "path": "tests/poll-browser-typed-motion.mjs",
+          "size": 7215
+        },
+        {
+          "path": "tests/poll-close-order.test.mjs",
+          "size": 3473
+        },
+        {
+          "path": "tests/poll-create-recovery.test.mjs",
+          "size": 4754
+        },
+        {
+          "path": "tests/poll-deadline-display.test.mjs",
+          "size": 1928
+        },
+        {
+          "path": "tests/poll-deadline.test.mjs",
+          "size": 7854
+        },
+        {
+          "path": "tests/poll-draft.test.mjs",
+          "size": 4325
+        },
+        {
+          "path": "tests/poll-idempotency.test.mjs",
+          "size": 5335
+        },
+        {
+          "path": "tests/poll-intent.test.mjs",
+          "size": 3035
+        },
+        {
+          "path": "tests/poll-interruption.test.mjs",
+          "size": 4867
+        },
+        {
+          "path": "tests/poll-meeting.test.mjs",
+          "size": 10448
+        },
+        {
+          "path": "tests/poll-multiple-recovery.test.mjs",
+          "size": 5815
+        },
+        {
+          "path": "tests/poll-multiple.test.mjs",
+          "size": 5777
+        },
+        {
+          "path": "tests/poll-storage-identity.test.mjs",
+          "size": 27522
+        },
+        {
+          "path": "tests/poll-template-boundary.test.mjs",
+          "size": 3522
+        },
+        {
+          "path": "tests/poll-template-recovery.test.mjs",
+          "size": 4968
+        },
+        {
+          "path": "tests/poll-template.test.mjs",
+          "size": 1809
+        },
+        {
+          "path": "tests/poll-type.test.mjs",
+          "size": 6872
+        },
+        {
+          "path": "tests/poll-visibility.test.mjs",
+          "size": 5646
+        },
+        {
+          "path": "tests/poll-vote-recovery.test.mjs",
+          "size": 5622
         },
         {
           "path": "tests/preferences.test.mjs",
@@ -1903,11 +2335,243 @@
           "size": 18048
         },
         {
+          "path": "tests/session-crash.test.mjs",
+          "size": 6068
+        },
+        {
+          "path": "tests/session-ownership.test.mjs",
+          "size": 4188
+        },
+        {
+          "path": "tests/startup.test.mjs",
+          "size": 1117
+        },
+        {
           "path": "tests/static.test.mjs",
           "size": 951
         }
       ],
       "commits": [
+        {
+          "sha": "e4ce274ed32bd345476c3a111ba8c5d0c67b464e",
+          "date": "2026-12-13T09:08:43Z"
+        },
+        {
+          "sha": "bf76f6abdc48a30e81c3099d4d5a7cc7b6066f4b",
+          "date": "2026-12-13T08:58:30Z"
+        },
+        {
+          "sha": "bfb25ad98a75f47881b90055a5b2f15c70477178",
+          "date": "2026-12-12T18:21:56Z"
+        },
+        {
+          "sha": "c3976226dbe593d457af27cd91d0651cf8b51fb6",
+          "date": "2026-12-12T08:57:19Z"
+        },
+        {
+          "sha": "4c6231791b61aadc1d1812ccd2c0f344eaf63cfa",
+          "date": "2026-12-12T08:53:47Z"
+        },
+        {
+          "sha": "01701c1681a77886603eb3a061e2bdeb9d5bda1f",
+          "date": "2026-12-11T23:57:23Z"
+        },
+        {
+          "sha": "7d7e5fbb18e270c63476c59b3142a1485220e459",
+          "date": "2026-12-11T23:56:39Z"
+        },
+        {
+          "sha": "9905d32ccbe91cec9574daabda188257c93cace7",
+          "date": "2026-12-11T23:55:34Z"
+        },
+        {
+          "sha": "9da5e16c916ba8b469671763e1cd5a376dcf2b46",
+          "date": "2026-12-10T08:47:33Z"
+        },
+        {
+          "sha": "8ead51b5b916634423c4744d2ac4831da3092223",
+          "date": "2026-12-09T12:16:00Z"
+        },
+        {
+          "sha": "2f677a6358cf208b303a3c29cf42d9ad1dcef362",
+          "date": "2026-12-07T10:45:01Z"
+        },
+        {
+          "sha": "d46ff98b50e680810e1ee8c191940107b1755df9",
+          "date": "2026-12-07T10:42:00Z"
+        },
+        {
+          "sha": "d2416a2da1089f9b9b1567a9f5ba3a5d0aa03802",
+          "date": "2026-12-04T16:02:57Z"
+        },
+        {
+          "sha": "aaa7545ae8514f81027f17afe7e0a6f38a40fcd7",
+          "date": "2026-12-03T08:07:42Z"
+        },
+        {
+          "sha": "2774ff3dd6dcd1b236603ebb5b659678bee7feed",
+          "date": "2026-12-03T08:06:09Z"
+        },
+        {
+          "sha": "2d8c198c04255b8ff9fd266cb61e1e4e076e4f2a",
+          "date": "2026-12-03T08:05:48Z"
+        },
+        {
+          "sha": "995cca4811ff5637869d89321b3351dd250c078b",
+          "date": "2026-12-02T09:40:31Z"
+        },
+        {
+          "sha": "92004be82f25dc2ac5fdc6b5d7fa6edd57f87c2e",
+          "date": "2026-12-02T09:25:04Z"
+        },
+        {
+          "sha": "c577c696085148ae2bf61a3314cd45a16b5e39d7",
+          "date": "2026-12-02T09:24:37Z"
+        },
+        {
+          "sha": "5f088f538df440c238f5eb99bac4d325eca32fba",
+          "date": "2026-12-02T09:23:03Z"
+        },
+        {
+          "sha": "ab5d70f6bfa10a92d65da8cf4dcf9f6ed2db20b9",
+          "date": "2026-11-30T08:29:02Z"
+        },
+        {
+          "sha": "c4ec3b148ed30a5d1f9c5b2aeb1e77c9eb83ff64",
+          "date": "2026-11-30T08:27:37Z"
+        },
+        {
+          "sha": "fdb9b464306cdc9c36e9b729c0ef04ba6c328fe0",
+          "date": "2026-11-29T11:45:52Z"
+        },
+        {
+          "sha": "86a09b3507a3fb35886d2480acc0223564d783ed",
+          "date": "2026-11-29T11:44:30Z"
+        },
+        {
+          "sha": "db032e08105789a25a985124db3d29441712205a",
+          "date": "2026-11-28T09:13:10Z"
+        },
+        {
+          "sha": "096501f45124c2c87f73d55ba136069be60a436d",
+          "date": "2026-11-26T08:03:08Z"
+        },
+        {
+          "sha": "a3961bfa24773f1e53dc2a42bf616a8df65269a2",
+          "date": "2026-11-25T12:30:41Z"
+        },
+        {
+          "sha": "75951c19f5cc864edf0bc07e6f4383b359603ff0",
+          "date": "2026-11-24T23:10:55Z"
+        },
+        {
+          "sha": "aa69197edf2c44e097690c947ef477c06d93b6e1",
+          "date": "2026-11-24T23:10:24Z"
+        },
+        {
+          "sha": "2d3adb167b934c014cd76383c9eea2cacaea1c3b",
+          "date": "2026-11-24T22:39:52Z"
+        },
+        {
+          "sha": "dc0fed6940419531c75893f8462bb27c4b5877b0",
+          "date": "2026-11-24T22:39:49Z"
+        },
+        {
+          "sha": "5c7bdbd0bc8670eaacd89187e9707fb2b64c44f2",
+          "date": "2026-11-24T22:39:31Z"
+        },
+        {
+          "sha": "6ff209e517925b997692cd88b73c172a5a80e852",
+          "date": "2026-11-24T22:38:49Z"
+        },
+        {
+          "sha": "d28484def29914c9de73cd6aaa9da8b5ffff9d87",
+          "date": "2026-11-23T08:51:49Z"
+        },
+        {
+          "sha": "60357e9447dd5f1858093b68e1c53b391d46beae",
+          "date": "2026-11-23T08:51:15Z"
+        },
+        {
+          "sha": "89160d1c1761fedf5a1dade0b948e31fb1755ed3",
+          "date": "2026-11-23T08:50:22Z"
+        },
+        {
+          "sha": "e72b38060e6d9f02b86f56b1f1908c2da996c9e4",
+          "date": "2026-11-23T08:48:50Z"
+        },
+        {
+          "sha": "ee433ae877089e46379b9719350320c9e9c5fa5f",
+          "date": "2026-11-23T08:48:28Z"
+        },
+        {
+          "sha": "0f24bad16b3e73b816b04be80666558637a78b66",
+          "date": "2026-11-23T08:48:17Z"
+        },
+        {
+          "sha": "b540a319a1257ec8cec08fa6bacd780c68832290",
+          "date": "2026-11-23T08:48:03Z"
+        },
+        {
+          "sha": "f3d91ede5938eea05fc150a121d25aac957c73d6",
+          "date": "2026-11-23T08:46:00Z"
+        },
+        {
+          "sha": "49edc57bdc75211460a879fca032963f93a1ffda",
+          "date": "2026-11-23T08:45:57Z"
+        },
+        {
+          "sha": "89bc7be85dc534537fa46df57e75bbe94d1cb108",
+          "date": "2026-11-23T08:45:53Z"
+        },
+        {
+          "sha": "cda4f703960c2ed9e86e044e88ad1050e687a72b",
+          "date": "2026-11-23T08:44:51Z"
+        },
+        {
+          "sha": "30e36e2969b5a2bcbdd19d1d786f42a306004f4a",
+          "date": "2026-11-23T08:44:04Z"
+        },
+        {
+          "sha": "f164bc6bfd5088b81585fa14189929dc1c808cee",
+          "date": "2026-11-22T09:29:45Z"
+        },
+        {
+          "sha": "d95a52e09dbeebed779fd74f5ac37d5617776fa5",
+          "date": "2026-11-21T10:35:14Z"
+        },
+        {
+          "sha": "b7b73353527b5ea0e03d8923443e710e0b660e8b",
+          "date": "2026-11-21T10:31:15Z"
+        },
+        {
+          "sha": "5aced229e09f1621933bb7dc5d53d1f25c24eb11",
+          "date": "2026-11-20T13:11:44Z"
+        },
+        {
+          "sha": "8678278c0c7205122b258a95e083e355412de5a1",
+          "date": "2026-11-19T19:13:35Z"
+        },
+        {
+          "sha": "f81413d74eb1f17e96a8dd383546840c6a2a7d3d",
+          "date": "2026-11-17T15:57:17Z"
+        },
+        {
+          "sha": "d7062b78007ec958f3efce30fd11d01621518095",
+          "date": "2026-11-14T22:29:43Z"
+        },
+        {
+          "sha": "1f68cc18aea5258a9a27d4ca74b7498a0ade84d9",
+          "date": "2026-11-13T23:32:03Z"
+        },
+        {
+          "sha": "a9e1a844ea98cd09d6ea0ae046ca3a9fad06a1ab",
+          "date": "2026-11-03T19:26:46Z"
+        },
+        {
+          "sha": "68f50b9a9d430099d9f5f00ddef34904cbcb9789",
+          "date": "2026-11-03T19:10:15Z"
+        },
         {
           "sha": "1b75cb03ec645d8f2aa1ddea9c7240299fc796bf",
           "date": "2026-10-30T07:50:42Z"
@@ -1935,9 +2599,9 @@
       ]
     },
     "pixel-rooms": {
-      "head": "76997080fce15b611ccdf75223f9edd3c4b0296c",
+      "head": "d9a7852b382d6c4dabcf9a49d25ca9a8c7aeec30",
       "branch": "main",
-      "total_commits": 7,
+      "total_commits": 11,
       "files": [
         {
           "path": ".dockerignore",
@@ -1946,6 +2610,10 @@
         {
           "path": ".env.example",
           "size": 325
+        },
+        {
+          "path": ".github/workflows/verify.yml",
+          "size": 746
         },
         {
           "path": ".gitignore",
@@ -1965,11 +2633,11 @@
         },
         {
           "path": "README.md",
-          "size": 2802
+          "size": 3878
         },
         {
           "path": "README.ru.md",
-          "size": 4190
+          "size": 5417
         },
         {
           "path": "assets/icon.svg",
@@ -1981,7 +2649,7 @@
         },
         {
           "path": "i18n/catalog.tsv",
-          "size": 40194
+          "size": 40517
         },
         {
           "path": "index.html",
@@ -2033,7 +2701,7 @@
         },
         {
           "path": "public/house/app.js",
-          "size": 10509
+          "size": 12580
         },
         {
           "path": "public/house/draft.js",
@@ -2042,6 +2710,10 @@
         {
           "path": "public/house/index.html",
           "size": 1708
+        },
+        {
+          "path": "public/house/tools.js",
+          "size": 901
         },
         {
           "path": "public/index.html",
@@ -2053,11 +2725,15 @@
         },
         {
           "path": "public/locales/en/house/app.js",
-          "size": 9334
+          "size": 11282
         },
         {
           "path": "public/locales/en/house/draft.js",
           "size": 1090
+        },
+        {
+          "path": "public/locales/en/house/tools.js",
+          "size": 901
         },
         {
           "path": "public/locales/en/pages/about/index.html",
@@ -2101,11 +2777,15 @@
         },
         {
           "path": "public/locales/ru/house/app.js",
-          "size": 10531
+          "size": 12613
         },
         {
           "path": "public/locales/ru/house/draft.js",
           "size": 1090
+        },
+        {
+          "path": "public/locales/ru/house/tools.js",
+          "size": 901
         },
         {
           "path": "public/locales/ru/pages/about/index.html",
@@ -2197,11 +2877,15 @@
         },
         {
           "path": "server/index.mjs",
-          "size": 24531
+          "size": 25242
         },
         {
           "path": "server/project.mjs",
           "size": 35
+        },
+        {
+          "path": "server/startup.mjs",
+          "size": 2573
         },
         {
           "path": "server/store.mjs",
@@ -2224,11 +2908,35 @@
           "size": 17574
         },
         {
+          "path": "tests/startup.test.mjs",
+          "size": 1117
+        },
+        {
           "path": "tests/static.test.mjs",
           "size": 951
+        },
+        {
+          "path": "tests/tools.test.mjs",
+          "size": 1062
         }
       ],
       "commits": [
+        {
+          "sha": "d9a7852b382d6c4dabcf9a49d25ca9a8c7aeec30",
+          "date": "2026-11-03T19:26:25Z"
+        },
+        {
+          "sha": "7019ce4ae7720e048bb95c8affd2af9d48fc5ffa",
+          "date": "2026-11-03T19:09:50Z"
+        },
+        {
+          "sha": "40e0531007acd32673c5a0798b4d2a89c8ece464",
+          "date": "2026-11-03T01:18:09Z"
+        },
+        {
+          "sha": "efa6758cfe80eb3b95fb30af02eb93b683659e20",
+          "date": "2026-11-03T01:14:07Z"
+        },
         {
           "sha": "76997080fce15b611ccdf75223f9edd3c4b0296c",
           "date": "2026-11-02T10:51:09Z"
@@ -2260,9 +2968,9 @@
       ]
     },
     "daily-minute": {
-      "head": "5d07f97274934f943ee489cec7d854dcf08ffa26",
+      "head": "684ef45f58cf8a936ce5f26f19ab7a77c882a833",
       "branch": "main",
-      "total_commits": 6,
+      "total_commits": 11,
       "files": [
         {
           "path": ".dockerignore",
@@ -2271,6 +2979,10 @@
         {
           "path": ".env.example",
           "size": 325
+        },
+        {
+          "path": ".github/workflows/verify.yml",
+          "size": 746
         },
         {
           "path": ".gitignore",
@@ -2286,15 +2998,15 @@
         },
         {
           "path": "OPERATIONS.md",
-          "size": 7512
+          "size": 8365
         },
         {
           "path": "README.md",
-          "size": 2856
+          "size": 3556
         },
         {
           "path": "README.ru.md",
-          "size": 4236
+          "size": 5134
         },
         {
           "path": "assets/icon.svg",
@@ -2306,7 +3018,7 @@
         },
         {
           "path": "i18n/catalog.tsv",
-          "size": 39915
+          "size": 40264
         },
         {
           "path": "index.html",
@@ -2366,7 +3078,7 @@
         },
         {
           "path": "public/locales/en/minute/app.js",
-          "size": 5234
+          "size": 6613
         },
         {
           "path": "public/locales/en/pages/about/index.html",
@@ -2410,7 +3122,7 @@
         },
         {
           "path": "public/locales/ru/minute/app.js",
-          "size": 5947
+          "size": 7485
         },
         {
           "path": "public/locales/ru/pages/about/index.html",
@@ -2450,7 +3162,7 @@
         },
         {
           "path": "public/minute/app.js",
-          "size": 5936
+          "size": 7474
         },
         {
           "path": "public/minute/index.html",
@@ -2494,7 +3206,7 @@
         },
         {
           "path": "public/shared/style.css",
-          "size": 14904
+          "size": 15195
         },
         {
           "path": "public/shared/themes.css",
@@ -2510,11 +3222,19 @@
         },
         {
           "path": "server/index.mjs",
-          "size": 24531
+          "size": 25572
         },
         {
           "path": "server/project.mjs",
           "size": 36
+        },
+        {
+          "path": "server/puzzle-snapshots.mjs",
+          "size": 1625
+        },
+        {
+          "path": "server/startup.mjs",
+          "size": 2573
         },
         {
           "path": "server/store.mjs",
@@ -2525,12 +3245,28 @@
           "size": 3639
         },
         {
+          "path": "tests/fixtures/daily-process.mjs",
+          "size": 557
+        },
+        {
           "path": "tests/preferences.test.mjs",
           "size": 5245
         },
         {
+          "path": "tests/puzzle-recovery.test.mjs",
+          "size": 5512
+        },
+        {
+          "path": "tests/puzzle-snapshots.test.mjs",
+          "size": 1325
+        },
+        {
           "path": "tests/server.test.mjs",
           "size": 17574
+        },
+        {
+          "path": "tests/startup.test.mjs",
+          "size": 1117
         },
         {
           "path": "tests/static.test.mjs",
@@ -2538,6 +3274,26 @@
         }
       ],
       "commits": [
+        {
+          "sha": "684ef45f58cf8a936ce5f26f19ab7a77c882a833",
+          "date": "2026-11-11T22:16:46Z"
+        },
+        {
+          "sha": "22d2bd2b87553c8066688d931ce453288c69b77a",
+          "date": "2026-11-11T10:46:46Z"
+        },
+        {
+          "sha": "1328303c2c52ef4080a5ac379ee0736fbed0eaa4",
+          "date": "2026-11-03T19:27:33Z"
+        },
+        {
+          "sha": "6ecfadb9dab08202348d68422bf30d1b1addfbf7",
+          "date": "2026-11-03T19:12:15Z"
+        },
+        {
+          "sha": "fcbf1583851e68f05e194309a7d25105da0e7e30",
+          "date": "2026-11-03T01:16:07Z"
+        },
         {
           "sha": "5d07f97274934f943ee489cec7d854dcf08ffa26",
           "date": "2026-10-30T07:56:52Z"
@@ -2565,9 +3321,9 @@
       ]
     },
     "odd-finds": {
-      "head": "ac35facdc48ea426c7181f71e3e0093173795bf1",
+      "head": "601d292c29be947ffbb35263b96d8e28d10f0851",
       "branch": "main",
-      "total_commits": 6,
+      "total_commits": 11,
       "files": [
         {
           "path": ".dockerignore",
@@ -2578,12 +3334,16 @@
           "size": 335
         },
         {
+          "path": ".github/workflows/verify.yml",
+          "size": 732
+        },
+        {
           "path": ".gitignore",
           "size": 2298
         },
         {
           "path": "Dockerfile",
-          "size": 496
+          "size": 536
         },
         {
           "path": "LICENSE",
@@ -2591,15 +3351,15 @@
         },
         {
           "path": "OPERATIONS.md",
-          "size": 7512
+          "size": 9577
         },
         {
           "path": "README.md",
-          "size": 2990
+          "size": 5471
         },
         {
           "path": "README.ru.md",
-          "size": 4694
+          "size": 7169
         },
         {
           "path": "assets/icon.svg",
@@ -2611,7 +3371,7 @@
         },
         {
           "path": "i18n/catalog.tsv",
-          "size": 39738
+          "size": 40258
         },
         {
           "path": "index.html",
@@ -2646,8 +3406,12 @@
           "size": 198
         },
         {
+          "path": "package-lock.json",
+          "size": 19495
+        },
+        {
           "path": "package.json",
-          "size": 361
+          "size": 408
         },
         {
           "path": "public/about/index.html",
@@ -2655,7 +3419,7 @@
         },
         {
           "path": "public/admin/app.js",
-          "size": 2780
+          "size": 3304
         },
         {
           "path": "public/admin/index.html",
@@ -2663,7 +3427,7 @@
         },
         {
           "path": "public/finds/app.js",
-          "size": 4620
+          "size": 4761
         },
         {
           "path": "public/finds/index.html",
@@ -2675,11 +3439,11 @@
         },
         {
           "path": "public/locales/en/admin/app.js",
-          "size": 2519
+          "size": 3019
         },
         {
           "path": "public/locales/en/finds/app.js",
-          "size": 4219
+          "size": 4338
         },
         {
           "path": "public/locales/en/pages/about/index.html",
@@ -2699,7 +3463,7 @@
         },
         {
           "path": "public/locales/en/shared/editorial.js",
-          "size": 11151
+          "size": 11832
         },
         {
           "path": "public/locales/en/shared/main.js",
@@ -2715,15 +3479,15 @@
         },
         {
           "path": "public/locales/en/shared/ui.js",
-          "size": 8351
+          "size": 8731
         },
         {
           "path": "public/locales/ru/admin/app.js",
-          "size": 2791
+          "size": 3315
         },
         {
           "path": "public/locales/ru/finds/app.js",
-          "size": 4653
+          "size": 4794
         },
         {
           "path": "public/locales/ru/pages/about/index.html",
@@ -2743,7 +3507,7 @@
         },
         {
           "path": "public/locales/ru/shared/editorial.js",
-          "size": 13359
+          "size": 14107
         },
         {
           "path": "public/locales/ru/shared/main.js",
@@ -2759,7 +3523,7 @@
         },
         {
           "path": "public/locales/ru/shared/ui.js",
-          "size": 9291
+          "size": 9740
         },
         {
           "path": "public/shared/boot.js",
@@ -2767,7 +3531,7 @@
         },
         {
           "path": "public/shared/editorial.js",
-          "size": 13359
+          "size": 14107
         },
         {
           "path": "public/shared/favicon.svg",
@@ -2807,27 +3571,47 @@
         },
         {
           "path": "public/shared/ui.js",
-          "size": 9291
+          "size": 9740
         },
         {
           "path": "server/content.mjs",
           "size": 4740
         },
         {
+          "path": "server/image-decoder.mjs",
+          "size": 926
+        },
+        {
           "path": "server/index.mjs",
-          "size": 24956
+          "size": 28243
         },
         {
           "path": "server/project.mjs",
           "size": 35
         },
         {
+          "path": "server/startup.mjs",
+          "size": 2573
+        },
+        {
           "path": "server/store.mjs",
-          "size": 2830
+          "size": 3168
         },
         {
           "path": "server/validation.mjs",
           "size": 3639
+        },
+        {
+          "path": "tests/alt.test.mjs",
+          "size": 2592
+        },
+        {
+          "path": "tests/fixtures/upload-process.mjs",
+          "size": 582
+        },
+        {
+          "path": "tests/pixel-decode.test.mjs",
+          "size": 3472
         },
         {
           "path": "tests/preferences.test.mjs",
@@ -2835,14 +3619,42 @@
         },
         {
           "path": "tests/server.test.mjs",
-          "size": 18092
+          "size": 18124
+        },
+        {
+          "path": "tests/startup.test.mjs",
+          "size": 1117
         },
         {
           "path": "tests/static.test.mjs",
           "size": 951
+        },
+        {
+          "path": "tests/upload-recovery.test.mjs",
+          "size": 6393
         }
       ],
       "commits": [
+        {
+          "sha": "601d292c29be947ffbb35263b96d8e28d10f0851",
+          "date": "2026-11-12T12:24:18Z"
+        },
+        {
+          "sha": "44995a454fcc11621f6fbdfcda8c7b1ae7f26dcb",
+          "date": "2026-11-11T22:23:14Z"
+        },
+        {
+          "sha": "cbdc15c743353f0859a4b1ef77e3dd9c172ac0be",
+          "date": "2026-11-11T22:20:57Z"
+        },
+        {
+          "sha": "c44521caa21531fd7fd06b137e7275be9d3ef81c",
+          "date": "2026-11-03T19:27:11Z"
+        },
+        {
+          "sha": "96213a41b217c1540b76e12ac1e0b6ea7d83fae3",
+          "date": "2026-11-03T19:10:39Z"
+        },
         {
           "sha": "ac35facdc48ea426c7181f71e3e0093173795bf1",
           "date": "2026-10-30T07:55:05Z"
@@ -2870,13 +3682,13 @@
       ]
     },
     "gather-bot": {
-      "head": "ebd924350ae85ef4dde47233a70c46a5006e6fec",
+      "head": "2d77e68bfcf2837b0335c614f3e16fde2a384bf4",
       "branch": "main",
-      "total_commits": 5,
+      "total_commits": 11,
       "files": [
         {
           "path": ".github/workflows/ci.yml",
-          "size": 314
+          "size": 671
         },
         {
           "path": ".gitignore",
@@ -2884,7 +3696,7 @@
         },
         {
           "path": "Cargo.toml",
-          "size": 339
+          "size": 462
         },
         {
           "path": "LICENSE",
@@ -2892,7 +3704,7 @@
         },
         {
           "path": "README.md",
-          "size": 4097
+          "size": 8647
         },
         {
           "path": "assets/cover.svg",
@@ -2900,22 +3712,74 @@
         },
         {
           "path": "docs/implementation-design.md",
-          "size": 1130
+          "size": 4671
         },
         {
           "path": "run.bat",
-          "size": 246
+          "size": 267
         },
         {
           "path": "run.command",
-          "size": 279
+          "size": 287
+        },
+        {
+          "path": "src/calendar.rs",
+          "size": 2277
+        },
+        {
+          "path": "src/commands.rs",
+          "size": 23022
+        },
+        {
+          "path": "src/diagnostics.rs",
+          "size": 1075
         },
         {
           "path": "src/main.rs",
-          "size": 15825
+          "size": 13020
+        },
+        {
+          "path": "src/replies.rs",
+          "size": 2636
+        },
+        {
+          "path": "src/startup.rs",
+          "size": 1693
+        },
+        {
+          "path": "src/transport_tests.rs",
+          "size": 14801
+        },
+        {
+          "path": "tests/diagnostics.py",
+          "size": 1237
         }
       ],
       "commits": [
+        {
+          "sha": "2d77e68bfcf2837b0335c614f3e16fde2a384bf4",
+          "date": "2026-11-09T13:54:07Z"
+        },
+        {
+          "sha": "e013e8dfa0eca1a27bbf0153e1af11f3ff034c0f",
+          "date": "2026-11-09T13:45:42Z"
+        },
+        {
+          "sha": "459c40662763dbc52a32cd83a0a5b30f6445648a",
+          "date": "2026-11-07T18:04:35Z"
+        },
+        {
+          "sha": "0cc9dbfa28617b33cb4431b47af7866eb358fe5d",
+          "date": "2026-11-07T18:00:12Z"
+        },
+        {
+          "sha": "2a8d29345fb467a415201be6c9bbf904e826de98",
+          "date": "2026-11-03T19:03:11Z"
+        },
+        {
+          "sha": "735f9229d29c142a9ae62c724b928c8611162bb8",
+          "date": "2026-11-03T18:45:45Z"
+        },
         {
           "sha": "ebd924350ae85ef4dde47233a70c46a5006e6fec",
           "date": "2026-10-30T07:30:16Z"
@@ -2939,13 +3803,13 @@
       ]
     },
     "traceboard": {
-      "head": "0f7850faca4b2a2acc25621ad21e155a9f416442",
+      "head": "d6f64b0a0fd330040611fd063788bbfedd1bdbff",
       "branch": "main",
-      "total_commits": 4,
+      "total_commits": 14,
       "files": [
         {
           "path": ".github/workflows/ci.yml",
-          "size": 314
+          "size": 1067
         },
         {
           "path": ".gitignore",
@@ -2953,7 +3817,7 @@
         },
         {
           "path": "Cargo.toml",
-          "size": 489
+          "size": 503
         },
         {
           "path": "LICENSE",
@@ -2961,31 +3825,59 @@
         },
         {
           "path": "PROJECT.md",
-          "size": 811
+          "size": 5226
         },
         {
           "path": "README.md",
-          "size": 4514
+          "size": 9253
         },
         {
           "path": "run.bat",
-          "size": 232
+          "size": 222
         },
         {
           "path": "run.command",
-          "size": 254
+          "size": 222
         },
         {
           "path": "src/main.rs",
-          "size": 11275
+          "size": 17139
+        },
+        {
+          "path": "src/outbox.rs",
+          "size": 16519
+        },
+        {
+          "path": "src/startup.rs",
+          "size": 1693
+        },
+        {
+          "path": "src/telegram.rs",
+          "size": 7748
         },
         {
           "path": "targets.example.json",
-          "size": 220
+          "size": 316
+        },
+        {
+          "path": "tests/diagnostics.py",
+          "size": 1241
+        },
+        {
+          "path": "tests/http_rules.py",
+          "size": 1962
+        },
+        {
+          "path": "tests/outbox.py",
+          "size": 6960
+        },
+        {
+          "path": "tests/outbox_recovery.py",
+          "size": 7908
         },
         {
           "path": "web/app.js",
-          "size": 5270
+          "size": 12552
         },
         {
           "path": "web/cover.svg",
@@ -2993,14 +3885,54 @@
         },
         {
           "path": "web/index.html",
-          "size": 1569
+          "size": 2382
         },
         {
           "path": "web/style.css",
-          "size": 3722
+          "size": 5119
         }
       ],
       "commits": [
+        {
+          "sha": "d6f64b0a0fd330040611fd063788bbfedd1bdbff",
+          "date": "2026-11-07T18:12:04Z"
+        },
+        {
+          "sha": "d6dadf183992fbabf79e3058f9c932ba948b1574",
+          "date": "2026-11-07T17:49:00Z"
+        },
+        {
+          "sha": "c2721ab256e9fb82a25dff5697970c3df184da88",
+          "date": "2026-11-07T17:45:59Z"
+        },
+        {
+          "sha": "4bb84c105b20ce55a81bdece7fc5abe90cd31d32",
+          "date": "2026-11-07T17:41:11Z"
+        },
+        {
+          "sha": "d8324df0e272e9536906df9d14ac7b12a396fa26",
+          "date": "2026-11-06T01:33:25Z"
+        },
+        {
+          "sha": "f995735b34625fb7e7d2ee917e2dd658731397b5",
+          "date": "2026-11-06T01:30:13Z"
+        },
+        {
+          "sha": "8d8592139b4771ac3fb668994fc6b662107d91a7",
+          "date": "2026-11-06T01:26:07Z"
+        },
+        {
+          "sha": "bee99666303e35dcb588ef4960cec9a15bd6df07",
+          "date": "2026-11-06T01:21:13Z"
+        },
+        {
+          "sha": "4694cf6d4e858dfc6943b99444b85ae6df6db761",
+          "date": "2026-11-03T19:03:35Z"
+        },
+        {
+          "sha": "1773877ffb2bcc76ddc3f27b11e983a18c44e33c",
+          "date": "2026-11-03T18:46:59Z"
+        },
         {
           "sha": "0f7850faca4b2a2acc25621ad21e155a9f416442",
           "date": "2026-10-30T07:34:35Z"
@@ -3020,21 +3952,25 @@
       ]
     },
     "relay-room": {
-      "head": "4ae7827eee181450baa3d9ac2de60a5a67317abe",
+      "head": "1ee5b39dc8b2e527c6e9a81e4531b01fe7cb9a75",
       "branch": "main",
-      "total_commits": 3,
+      "total_commits": 17,
       "files": [
         {
           "path": ".github/workflows/ci.yml",
-          "size": 314
+          "size": 1044
         },
         {
           "path": ".gitignore",
           "size": 818
         },
         {
+          "path": "ARCHITECTURE.md",
+          "size": 2904
+        },
+        {
           "path": "Cargo.toml",
-          "size": 400
+          "size": 449
         },
         {
           "path": "LICENSE",
@@ -3042,27 +3978,63 @@
         },
         {
           "path": "PROJECT.md",
-          "size": 728
+          "size": 4872
         },
         {
           "path": "README.md",
-          "size": 2863
+          "size": 7158
         },
         {
           "path": "run.bat",
-          "size": 162
+          "size": 183
         },
         {
           "path": "run.command",
-          "size": 194
+          "size": 202
+        },
+        {
+          "path": "src/application/ports.rs",
+          "size": 1289
+        },
+        {
+          "path": "src/application/room.rs",
+          "size": 16251
+        },
+        {
+          "path": "src/domain/model.rs",
+          "size": 8047
+        },
+        {
+          "path": "src/infrastructure/startup.rs",
+          "size": 1693
+        },
+        {
+          "path": "src/infrastructure/storage.rs",
+          "size": 8910
         },
         {
           "path": "src/main.rs",
-          "size": 7911
+          "size": 6821
+        },
+        {
+          "path": "tests/diagnostics.py",
+          "size": 1236
+        },
+        {
+          "path": "tests/quality.py",
+          "size": 7326
+        },
+        {
+          "path": "tests/resilience.py",
+          "size": 6244
+        },
+        {
+          "path": "tests/restore.py",
+          "size": 3232
         },
         {
           "path": "web/app.js",
-          "size": 6128
+          "size": 14545
         },
         {
           "path": "web/cover.svg",
@@ -3070,14 +4042,70 @@
         },
         {
           "path": "web/index.html",
-          "size": 2070
+          "size": 2591
         },
         {
           "path": "web/style.css",
-          "size": 3604
+          "size": 5077
         }
       ],
       "commits": [
+        {
+          "sha": "1ee5b39dc8b2e527c6e9a81e4531b01fe7cb9a75",
+          "date": "2026-12-08T11:21:59Z"
+        },
+        {
+          "sha": "3a54bf19665195f74b89eb634ca98eaf46a7698d",
+          "date": "2026-12-08T11:21:30Z"
+        },
+        {
+          "sha": "12097dbad1b60e264418f9dd18f16770d8308c49",
+          "date": "2026-12-08T11:18:33Z"
+        },
+        {
+          "sha": "ffc67c91689c5572c355ba9ec0eff4ac921ae98c",
+          "date": "2026-11-06T01:13:18Z"
+        },
+        {
+          "sha": "1c1dc797566ce27bf36c4db0aac4201c7fcba279",
+          "date": "2026-11-06T01:12:03Z"
+        },
+        {
+          "sha": "ef6793f6123a9ce4301fbfc4cb7599810ff1f805",
+          "date": "2026-11-06T01:10:51Z"
+        },
+        {
+          "sha": "82c85231fdc6c9590cc8b6492ed2de8b5907ef15",
+          "date": "2026-11-06T01:07:52Z"
+        },
+        {
+          "sha": "42e15a9341eae1416853dbeb1d86d37d1b365fff",
+          "date": "2026-11-05T00:15:16Z"
+        },
+        {
+          "sha": "a432baf4097ce40b50779034a1ce4f0a5ef69523",
+          "date": "2026-11-05T00:12:43Z"
+        },
+        {
+          "sha": "420f5a3daf3de42271bf3163020d7707b888ef63",
+          "date": "2026-11-05T00:09:34Z"
+        },
+        {
+          "sha": "9992c46694eca4eb5ad24f7db5af70444bedff58",
+          "date": "2026-11-05T00:06:33Z"
+        },
+        {
+          "sha": "d8c55d523f3f4c05e1d60862eb9e77e92a05d680",
+          "date": "2026-11-05T00:00:20Z"
+        },
+        {
+          "sha": "f69492cbb62e83eab5ff1d1ba9738f2110ae3a8a",
+          "date": "2026-11-03T19:04:26Z"
+        },
+        {
+          "sha": "f7716cb0305c974c970c7ac0df1bbd5cc5b63d7e",
+          "date": "2026-11-03T18:51:27Z"
+        },
         {
           "sha": "4ae7827eee181450baa3d9ac2de60a5a67317abe",
           "date": "2026-10-30T07:39:42Z"
@@ -3093,13 +4121,13 @@
       ]
     },
     "pocket-index": {
-      "head": "66abba2213aae4e39bdf66bf6e474e36c272521d",
+      "head": "5d144998748944ac42f7a07af70519bf9a747f92",
       "branch": "main",
-      "total_commits": 4,
+      "total_commits": 8,
       "files": [
         {
           "path": ".github/workflows/ci.yml",
-          "size": 432
+          "size": 858
         },
         {
           "path": ".gitignore",
@@ -3115,23 +4143,43 @@
         },
         {
           "path": "PROJECT.md",
-          "size": 797
+          "size": 2523
         },
         {
           "path": "README.md",
-          "size": 3006
+          "size": 6526
         },
         {
           "path": "run.bat",
-          "size": 131
+          "size": 152
         },
         {
           "path": "run.command",
-          "size": 154
+          "size": 162
+        },
+        {
+          "path": "src/indexer.rs",
+          "size": 17459
         },
         {
           "path": "src/main.rs",
-          "size": 6320
+          "size": 7607
+        },
+        {
+          "path": "src/query.rs",
+          "size": 1511
+        },
+        {
+          "path": "src/startup.rs",
+          "size": 1693
+        },
+        {
+          "path": "tests/diagnostics.py",
+          "size": 1245
+        },
+        {
+          "path": "tests/retained_index.py",
+          "size": 6302
         },
         {
           "path": "tests/smoke.py",
@@ -3139,7 +4187,7 @@
         },
         {
           "path": "web/app.js",
-          "size": 6179
+          "size": 11175
         },
         {
           "path": "web/cover.svg",
@@ -3147,14 +4195,30 @@
         },
         {
           "path": "web/index.html",
-          "size": 2243
+          "size": 2708
         },
         {
           "path": "web/style.css",
-          "size": 4260
+          "size": 4729
         }
       ],
       "commits": [
+        {
+          "sha": "5d144998748944ac42f7a07af70519bf9a747f92",
+          "date": "2026-11-04T09:44:36Z"
+        },
+        {
+          "sha": "1b8605bcb0a7b8ec7a715bfd7b1e7f7bf23bd3da",
+          "date": "2026-11-04T09:38:33Z"
+        },
+        {
+          "sha": "2d01049b47497ab8ac71e2e3fc4abe347230e4fa",
+          "date": "2026-11-03T19:03:50Z"
+        },
+        {
+          "sha": "bb339e824814e4482af989e7af7b1c50d7b1040a",
+          "date": "2026-11-03T18:48:47Z"
+        },
         {
           "sha": "66abba2213aae4e39bdf66bf6e474e36c272521d",
           "date": "2026-10-30T07:44:23Z"
@@ -3174,13 +4238,13 @@
       ]
     },
     "forge-queue": {
-      "head": "c261574e72cc568ab11e7e3116640c3af419f86f",
+      "head": "2fdd58910ad71e7bd0e5e735a1ba33a52ffac850",
       "branch": "main",
-      "total_commits": 6,
+      "total_commits": 11,
       "files": [
         {
           "path": ".github/workflows/ci.yml",
-          "size": 432
+          "size": 849
         },
         {
           "path": ".gitignore",
@@ -3188,7 +4252,7 @@
         },
         {
           "path": "Cargo.toml",
-          "size": 473
+          "size": 483
         },
         {
           "path": "LICENSE",
@@ -3196,31 +4260,43 @@
         },
         {
           "path": "PROJECT.md",
-          "size": 860
+          "size": 3080
         },
         {
           "path": "README.md",
-          "size": 3357
+          "size": 6479
         },
         {
           "path": "run.bat",
-          "size": 131
+          "size": 152
         },
         {
           "path": "run.command",
-          "size": 154
+          "size": 162
         },
         {
           "path": "src/main.rs",
-          "size": 7916
+          "size": 11082
+        },
+        {
+          "path": "src/startup.rs",
+          "size": 1385
+        },
+        {
+          "path": "tests/diagnostics.py",
+          "size": 1231
         },
         {
           "path": "tests/smoke.py",
           "size": 2018
         },
         {
+          "path": "tests/upload_recovery.py",
+          "size": 5373
+        },
+        {
           "path": "web/app.js",
-          "size": 6585
+          "size": 8075
         },
         {
           "path": "web/cover.svg",
@@ -3236,6 +4312,26 @@
         }
       ],
       "commits": [
+        {
+          "sha": "2fdd58910ad71e7bd0e5e735a1ba33a52ffac850",
+          "date": "2026-11-13T23:27:49Z"
+        },
+        {
+          "sha": "98c285a95d508dd37ace38251092e26d8239006b",
+          "date": "2026-11-12T12:29:14Z"
+        },
+        {
+          "sha": "66d27a0c575c119ed9c0f9265b49987007a6032d",
+          "date": "2026-11-12T12:27:23Z"
+        },
+        {
+          "sha": "49ac57c34089b79996d681d806a944fd71d93262",
+          "date": "2026-11-03T19:04:10Z"
+        },
+        {
+          "sha": "c4176839372a37d9a5f2f3459ec2ffe7b8951348",
+          "date": "2026-11-03T18:49:44Z"
+        },
         {
           "sha": "c261574e72cc568ab11e7e3116640c3af419f86f",
           "date": "2026-10-30T07:43:09Z"
@@ -3263,25 +4359,25 @@
       ]
     },
     "den9911": {
-      "head": "5bae762b319f411269c92c216895639b6b557f24",
+      "head": "acb99c5e0b53983cf2608eeab3d3313e5b7df85e",
       "branch": "main",
-      "total_commits": 6,
+      "total_commits": 87,
       "files": [
         {
           "path": ".github/workflows/profile-visuals.yml",
-          "size": 855
+          "size": 1383
         },
         {
           "path": "README.md",
-          "size": 2635
+          "size": 2885
         },
         {
           "path": "README.ru.md",
-          "size": 3514
+          "size": 3891
         },
         {
           "path": "SITE.md",
-          "size": 1453
+          "size": 2149
         },
         {
           "path": "assets/DEVICON-LICENSE",
@@ -3301,19 +4397,19 @@
         },
         {
           "path": "assets/profile/activity-en-dark.svg",
-          "size": 4794
+          "size": 7771
         },
         {
           "path": "assets/profile/activity-en-light.svg",
-          "size": 4794
+          "size": 7771
         },
         {
           "path": "assets/profile/activity-ru-dark.svg",
-          "size": 4942
+          "size": 7941
         },
         {
           "path": "assets/profile/activity-ru-light.svg",
-          "size": 4942
+          "size": 7941
         },
         {
           "path": "assets/profile/intro-en-dark.svg",
@@ -3404,6 +4500,14 @@
           "size": 1
         },
         {
+          "path": "docs/activity.js",
+          "size": 6123
+        },
+        {
+          "path": "docs/activity.json",
+          "size": 37993
+        },
+        {
           "path": "docs/assets/DEVICON-LICENSE",
           "size": 1073
         },
@@ -3446,6 +4550,14 @@
         {
           "path": "docs/assets/previews/pixel-rooms.jpg",
           "size": 90112
+        },
+        {
+          "path": "docs/assets/profile-cover.png",
+          "size": 41615
+        },
+        {
+          "path": "docs/assets/profile-cover.svg",
+          "size": 1033
         },
         {
           "path": "docs/assets/projects/caption-club.svg",
@@ -3497,15 +4609,15 @@
         },
         {
           "path": "docs/index.html",
-          "size": 832
+          "size": 2131
         },
         {
           "path": "docs/portfolio.css",
-          "size": 10707
+          "size": 13131
         },
         {
           "path": "docs/portfolio.js",
-          "size": 16755
+          "size": 16919
         },
         {
           "path": "docs/preferences-model.js",
@@ -3705,22 +4817,354 @@
         },
         {
           "path": "profile/README.md",
-          "size": 1226
+          "size": 4343
         },
         {
           "path": "profile/data.json",
-          "size": 59345
+          "size": 126992
         },
         {
           "path": "profile/refresh.py",
-          "size": 1861
+          "size": 3306
         },
         {
           "path": "profile/render.py",
-          "size": 6383
+          "size": 7755
+        },
+        {
+          "path": "profile/tests/activity.test.mjs",
+          "size": 685
+        },
+        {
+          "path": "profile/tests/test_refresh.py",
+          "size": 2563
         }
       ],
       "commits": [
+        {
+          "sha": "acb99c5e0b53983cf2608eeab3d3313e5b7df85e",
+          "date": "2026-12-13T18:55:36Z"
+        },
+        {
+          "sha": "6b73d1e30256b1d0f4d8bbdb090bf9b5dfec5973",
+          "date": "2026-12-13T04:43:01Z"
+        },
+        {
+          "sha": "361d7568e7891c77e7c5213f30596bf1614b4425",
+          "date": "2026-12-12T09:46:55Z"
+        },
+        {
+          "sha": "66c1f94f7d19e79b54872bba2a2c323d01fdf302",
+          "date": "2026-12-11T15:26:22Z"
+        },
+        {
+          "sha": "85e2477fb1c3e048316e578f1991861c25259dbb",
+          "date": "2026-12-10T23:09:45Z"
+        },
+        {
+          "sha": "37df5f2f7266e1d80bb7568fe13464e49ae7cc23",
+          "date": "2026-12-10T03:21:33Z"
+        },
+        {
+          "sha": "5efa2d6118f61d1f1db5ab5764ac1075d56d65b9",
+          "date": "2026-12-09T11:43:40Z"
+        },
+        {
+          "sha": "a5dea489c1f1fd9259b351394b33ebaba97e30a7",
+          "date": "2026-12-08T18:49:18Z"
+        },
+        {
+          "sha": "ec362bf8395ad17f93a29d35fe27a15e4fce1af2",
+          "date": "2026-12-08T02:20:11Z"
+        },
+        {
+          "sha": "6755c298254e023554bd37891d9b210348a01b86",
+          "date": "2026-12-07T08:37:29Z"
+        },
+        {
+          "sha": "f55d2af1964455a4ae7809625a3508058ab5f2af",
+          "date": "2026-12-06T20:44:15Z"
+        },
+        {
+          "sha": "b17cb2eda6edee56ffe730670c51213e95b7b9dc",
+          "date": "2026-12-06T07:51:16Z"
+        },
+        {
+          "sha": "0e27dd327535c4c0f2c0ac15742354331bcdd12e",
+          "date": "2026-12-05T20:43:11Z"
+        },
+        {
+          "sha": "0706446186f34f74f631796dc6e2fa2351c84e1d",
+          "date": "2026-12-05T08:04:37Z"
+        },
+        {
+          "sha": "fde2cad3fd4700cb9d06aa05fa85024b63a42425",
+          "date": "2026-12-04T21:00:38Z"
+        },
+        {
+          "sha": "661a9abcbdcea06fdaa128a5ef68a5cabd1ba985",
+          "date": "2026-12-04T08:04:29Z"
+        },
+        {
+          "sha": "734606be9233d8d218c034817689985aa83f663d",
+          "date": "2026-12-03T07:52:22Z"
+        },
+        {
+          "sha": "3b8f70a1b01128b6270fbd0e5cf6e81b4cb007d3",
+          "date": "2026-12-02T03:06:30Z"
+        },
+        {
+          "sha": "70417f4030fba517e0f5b2a7a9b59323df6abb3b",
+          "date": "2026-12-01T02:40:38Z"
+        },
+        {
+          "sha": "3f1fbba25536aecb22f254c241f628531a7c93b7",
+          "date": "2026-11-30T08:44:38Z"
+        },
+        {
+          "sha": "2b3c8fd89c5acf84c67f6cb96efec0ee31f1a77d",
+          "date": "2026-11-29T20:42:51Z"
+        },
+        {
+          "sha": "60d882dcccf641185093f1d674dd5256c35fb7e0",
+          "date": "2026-11-29T07:43:01Z"
+        },
+        {
+          "sha": "4f938060f0dfcfb7fd8c5ee8d79d007d24daaec5",
+          "date": "2026-11-28T20:21:19Z"
+        },
+        {
+          "sha": "5a1ba6e87358d0a768a4f320d4a7e83a42278ff2",
+          "date": "2026-11-28T08:06:23Z"
+        },
+        {
+          "sha": "5591200980ce8df8251bcc2e4c93be5bf8ee12da",
+          "date": "2026-11-27T21:28:34Z"
+        },
+        {
+          "sha": "0a67ae1b67da75bac6a8f9b034a8337e519b90e7",
+          "date": "2026-11-27T08:49:23Z"
+        },
+        {
+          "sha": "54d74b4b7162fd21778894c8ef4819f07af0f667",
+          "date": "2026-11-26T21:44:31Z"
+        },
+        {
+          "sha": "1a96be2410c0ef74d94b6d774539426f24d64eb5",
+          "date": "2026-11-26T08:38:16Z"
+        },
+        {
+          "sha": "110932f4f717d08540d830f3aae5567a480452f2",
+          "date": "2026-11-25T21:51:14Z"
+        },
+        {
+          "sha": "4e9b6ecdecf56a698fc53d9f0573d09e5884350e",
+          "date": "2026-11-25T08:52:48Z"
+        },
+        {
+          "sha": "92a57cf3d26b0f4c50c28c5e2b255a2261b5f07d",
+          "date": "2026-11-24T22:37:26Z"
+        },
+        {
+          "sha": "d512156864470181f86a69d3ec5aa4133bf7c977",
+          "date": "2026-11-24T10:07:07Z"
+        },
+        {
+          "sha": "a740a0ab6246190c25f9d27b8ebb394d6f6867b3",
+          "date": "2026-11-24T00:05:13Z"
+        },
+        {
+          "sha": "2e87087aad403eb3b7b76523c7f1271082a5fde1",
+          "date": "2026-11-23T07:54:11Z"
+        },
+        {
+          "sha": "7279ce97ba17e9c90481e43f45f2add3461e2cdf",
+          "date": "2026-11-22T19:51:26Z"
+        },
+        {
+          "sha": "1cd07dc500ef4fd7125f5099dd52e1aea9b080bd",
+          "date": "2026-11-22T07:07:53Z"
+        },
+        {
+          "sha": "2e0a8cba56ae2312ac77d68d326c37e88122de86",
+          "date": "2026-11-21T19:30:09Z"
+        },
+        {
+          "sha": "de8fdd1f20c6fe74b68835c64bd4e9fe7071721c",
+          "date": "2026-11-21T07:26:30Z"
+        },
+        {
+          "sha": "b1d5eee1b0cded0f4f7552f4c20e43dae5f0aa04",
+          "date": "2026-11-20T20:33:27Z"
+        },
+        {
+          "sha": "05fc73bfddd62cd55a1b08daecd0929403df55e8",
+          "date": "2026-11-20T07:30:31Z"
+        },
+        {
+          "sha": "292e454c3874f8ba16a4e850db5d25758bce36f7",
+          "date": "2026-11-19T20:49:45Z"
+        },
+        {
+          "sha": "35681be6753576f60ec5205118423784710b4f45",
+          "date": "2026-11-19T07:40:00Z"
+        },
+        {
+          "sha": "4ec8ad25419e3f8c7ed633a16b81ecf7ff3b65ac",
+          "date": "2026-11-18T20:44:23Z"
+        },
+        {
+          "sha": "1b3259144c4c05100eee9277991ba5d8087988b9",
+          "date": "2026-11-18T07:43:45Z"
+        },
+        {
+          "sha": "5af98fc9076f9109fa78028c3c7355955ae9d461",
+          "date": "2026-11-17T21:06:43Z"
+        },
+        {
+          "sha": "6c8eac388a70c9fd77e47fcb3e66a54e7c389607",
+          "date": "2026-11-17T08:09:47Z"
+        },
+        {
+          "sha": "1e77d423b1df24a93d4c64c9e1c9002170edb0f7",
+          "date": "2026-11-16T22:21:22Z"
+        },
+        {
+          "sha": "105d10a5cbfdb519572cb0921aa6387296f13969",
+          "date": "2026-11-16T06:49:49Z"
+        },
+        {
+          "sha": "632449d122fd6ed2692d09a954ebf843dcc51996",
+          "date": "2026-11-15T18:59:09Z"
+        },
+        {
+          "sha": "8995d7d32a0950abb6f702614af1bfa71d89d337",
+          "date": "2026-11-15T06:50:38Z"
+        },
+        {
+          "sha": "24395f27e1a32ce40d45dd9ac66647cf66839fb6",
+          "date": "2026-11-14T22:36:43Z"
+        },
+        {
+          "sha": "eb6f54c000939b65ed0c5dbf24260395161db8c0",
+          "date": "2026-11-14T18:19:22Z"
+        },
+        {
+          "sha": "b8a84d035a681f231af6e96e7aaa37ddfd2382e4",
+          "date": "2026-11-14T06:45:22Z"
+        },
+        {
+          "sha": "de98f50a0ab57a6030fa485c276b5f3062e51237",
+          "date": "2026-11-13T19:53:55Z"
+        },
+        {
+          "sha": "2aefc4eb6577769635a416a8a1c809edba98fdfb",
+          "date": "2026-11-13T06:58:06Z"
+        },
+        {
+          "sha": "0c52e1ab5f25d339003c1f8973ee36c0feecc838",
+          "date": "2026-11-12T20:08:49Z"
+        },
+        {
+          "sha": "fcf02cf59148fa406225f590519991633bf65f8a",
+          "date": "2026-11-12T07:26:37Z"
+        },
+        {
+          "sha": "b8e2404af202a0093ee487a6966980897822fddc",
+          "date": "2026-11-11T19:44:18Z"
+        },
+        {
+          "sha": "bbff804bcd47b3e6d0de5f3bcf1a7c1edb117fa8",
+          "date": "2026-11-11T06:47:46Z"
+        },
+        {
+          "sha": "2644c021e0ce851bbbe98cf8e1ea74489527f8bb",
+          "date": "2026-11-10T19:53:00Z"
+        },
+        {
+          "sha": "79ca40f3847a414288fea8f55f9406d4d29aaaea",
+          "date": "2026-11-10T07:30:45Z"
+        },
+        {
+          "sha": "83ffb4fc0d7ccd886013b41c7d9b8644fd8ee29a",
+          "date": "2026-11-09T22:32:44Z"
+        },
+        {
+          "sha": "3407a5934f89249cdcc013bf1d20e811774f9db9",
+          "date": "2026-11-09T06:54:18Z"
+        },
+        {
+          "sha": "403e8531639d755ab0d211bb169a0fbb3bf27d04",
+          "date": "2026-11-08T22:16:54Z"
+        },
+        {
+          "sha": "6de942b07bf44aed555e9555709e9ecf409d1fd6",
+          "date": "2026-11-08T13:41:52Z"
+        },
+        {
+          "sha": "4c312e936303a01a342181301e08f0550a698997",
+          "date": "2026-11-08T06:20:49Z"
+        },
+        {
+          "sha": "809d7cf7fcd329165283b0e2f873f2cb92cbd76f",
+          "date": "2026-11-07T22:02:04Z"
+        },
+        {
+          "sha": "f6c5d30255fe23d1a9f53de468fadb216a7bfd3a",
+          "date": "2026-11-07T13:19:21Z"
+        },
+        {
+          "sha": "f55c93dcd3d470dc210b8917148160f5e45b9962",
+          "date": "2026-11-07T06:14:59Z"
+        },
+        {
+          "sha": "0ac068d48ca35f652ed56d166ffacbe889b7b61a",
+          "date": "2026-11-06T19:33:51Z"
+        },
+        {
+          "sha": "00e8874bb2e9f5c089f20ac9f6bd4e15f4ee206f",
+          "date": "2026-11-06T07:01:28Z"
+        },
+        {
+          "sha": "6ace683c0eb5c9eb7009b4facca81bdf76abf672",
+          "date": "2026-11-05T20:07:36Z"
+        },
+        {
+          "sha": "441c6126df132b11a9f3fcb37f533651bc41e4c1",
+          "date": "2026-11-05T07:02:35Z"
+        },
+        {
+          "sha": "f5218f70e5e4674a6fa7675dd5dad41c463127fe",
+          "date": "2026-11-04T19:54:54Z"
+        },
+        {
+          "sha": "4c4780ae3ee5706a1786849e3a5f012fa81bc3fe",
+          "date": "2026-11-04T06:43:18Z"
+        },
+        {
+          "sha": "6d5376c059036a3d720352efa72c940a7bf405ed",
+          "date": "2026-11-03T19:38:31Z"
+        },
+        {
+          "sha": "e3a80d5e7a20bc1bbea5fb4108b9b1b781a68269",
+          "date": "2026-11-03T07:00:05Z"
+        },
+        {
+          "sha": "330a9b3311bca141b2ead1290b12e935479f1ebc",
+          "date": "2026-11-03T01:16:42Z"
+        },
+        {
+          "sha": "5dbe0850766f91606bd039c6772303e5d4d6bd04",
+          "date": "2026-11-02T21:49:37Z"
+        },
+        {
+          "sha": "6a3799914de320abaad54e7c493bec2269928dcf",
+          "date": "2026-11-02T11:59:27Z"
+        },
+        {
+          "sha": "7c89140cc4087309daed8a2383920111185aad73",
+          "date": "2026-11-02T11:58:32Z"
+        },
         {
           "sha": "5bae762b319f411269c92c216895639b6b557f24",
           "date": "2026-10-28T17:59:45Z"

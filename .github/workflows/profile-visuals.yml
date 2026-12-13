@@ -37,7 +37,7 @@ jobs:
         run: |
           git add profile/data.json assets/profile/ docs/activity.json README.md README.ru.md
           if git diff --cached --quiet; then exit 0; fi
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Refresh public profile charts'
+          git config user.name 'Dan Vasily Remember'
+          git config user.email '162750896+den9911@users.noreply.github.com'
+          git commit --author='Dan Vasily Remember <162750896+den9911@users.noreply.github.com>' -m 'Refresh public profile charts'
           git push
