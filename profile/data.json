@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "as_of": "2026-12-13",
-  "updated_at": "2026-12-13T21:58:05+00:00",
+  "as_of": "2026-12-14",
+  "updated_at": "2026-12-14T14:33:02+00:00",
   "window_days": 90,
   "repositories": {
     "caption-club": {
@@ -1854,9 +1854,9 @@
       ]
     },
     "crowd-decides": {
-      "head": "1f76faff788bcc79f486bac5b6893b79e3403a16",
+      "head": "a775905bc346eacde8841c3fc211a89c95839419",
       "branch": "main",
-      "total_commits": 62,
+      "total_commits": 63,
       "files": [
         {
           "path": ".dockerignore",
@@ -1872,7 +1872,7 @@
         },
         {
           "path": ".github/workflows/verify.yml",
-          "size": 1614
+          "size": 1636
         },
         {
           "path": ".gitignore",
@@ -1931,8 +1931,12 @@
           "size": 174
         },
         {
+          "path": "ops/backup-contract.md",
+          "size": 3644
+        },
+        {
           "path": "ops/backup.mjs",
-          "size": 534
+          "size": 1806
         },
         {
           "path": "ops/check.mjs",
@@ -2199,6 +2203,10 @@
           "size": 3639
         },
         {
+          "path": "tests/backup.test.mjs",
+          "size": 4088
+        },
+        {
           "path": "tests/helpers/poll-process.mjs",
           "size": 1964
         },
@@ -2312,7 +2320,7 @@
         },
         {
           "path": "tests/poll-storage-identity.test.mjs",
-          "size": 27522
+          "size": 30931
         },
         {
           "path": "tests/poll-template-boundary.test.mjs",
@@ -2364,6 +2372,10 @@
         }
       ],
       "commits": [
+        {
+          "sha": "a775905bc346eacde8841c3fc211a89c95839419",
+          "date": "2026-12-14T09:12:03Z"
+        },
         {
           "sha": "1f76faff788bcc79f486bac5b6893b79e3403a16",
           "date": "2026-12-13T21:02:18Z"
@@ -4375,9 +4387,9 @@
       ]
     },
     "den9911": {
-      "head": "75005b045211b799469d3739d9c3ac9fb1c43060",
+      "head": "ca1486d5d491322f6ec468f4a6b39746ef2ee37a",
       "branch": "main",
-      "total_commits": 11,
+      "total_commits": 12,
       "files": [
         {
           "path": ".github/workflows/profile-visuals.yml",
@@ -4525,7 +4537,7 @@
         },
         {
           "path": "docs/activity.json",
-          "size": 29014
+          "size": 29260
         },
         {
           "path": "docs/assets/DEVICON-LICENSE",
@@ -4845,7 +4857,7 @@
         },
         {
           "path": "profile/data.json",
-          "size": 118350
+          "size": 118832
         },
         {
           "path": "profile/refresh.py",
@@ -4869,6 +4881,10 @@
         }
       ],
       "commits": [
+        {
+          "sha": "ca1486d5d491322f6ec468f4a6b39746ef2ee37a",
+          "date": "2026-12-13T21:58:24Z"
+        },
         {
           "sha": "75005b045211b799469d3739d9c3ac9fb1c43060",
           "date": "2026-12-13T20:17:55Z"
