@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "as_of": "2026-12-16",
-  "updated_at": "2026-12-16T21:15:34+00:00",
+  "as_of": "2026-12-17",
+  "updated_at": "2026-12-17T06:10:14+00:00",
   "window_days": 90,
   "repositories": {
     "caption-club": {
@@ -268,8 +268,16 @@
     },
     "crowd-decides": {
       "branch": "main",
-      "total_commits": 68,
+      "total_commits": 74,
       "commits": [
+        {
+          "sha": "d2342326e6e735291433a2b2f93556612f8ea7da",
+          "date": "2026-12-16T21:24:14Z"
+        },
+        {
+          "sha": "a3f9415974a46d8c7026444c13d02df9a9934697",
+          "date": "2026-12-16T21:22:28Z"
+        },
         {
           "sha": "25b78c17f8a99f5d844782887fb74ca309645fd8",
           "date": "2026-12-16T21:12:55Z"
@@ -277,6 +285,10 @@
         {
           "sha": "045df9533c617a6c8e598f047d33a7e1cd4f2f2c",
           "date": "2026-12-16T21:10:58Z"
+        },
+        {
+          "sha": "1ce43c8cdd8c2ea328462fb19628f773b545b001",
+          "date": "2026-12-16T08:51:04Z"
         },
         {
           "sha": "4271cd761aca3b4bee52c040709e554da0c2bfbb",
@@ -329,6 +341,18 @@
         {
           "sha": "9905d32ccbe91cec9574daabda188257c93cace7",
           "date": "2026-12-11T23:55:34Z"
+        },
+        {
+          "sha": "634661400a4eef1a17c9a0d4eb2369a30f04ffb3",
+          "date": "2026-12-11T23:28:19Z"
+        },
+        {
+          "sha": "ddd7855e11ff149d1c896c896f6e06ce72771e62",
+          "date": "2026-12-11T08:43:11Z"
+        },
+        {
+          "sha": "1f77b24e60bc5363a6430a44a8acd5ab05301234",
+          "date": "2026-12-11T08:42:21Z"
         },
         {
           "sha": "9da5e16c916ba8b469671763e1cd5a376dcf2b46",
@@ -970,8 +994,12 @@
     },
     "den9911": {
       "branch": "main",
-      "total_commits": 15,
+      "total_commits": 16,
       "commits": [
+        {
+          "sha": "9af09b31847f89fab4d71e7f52dda2c027801069",
+          "date": "2026-12-16T21:16:06Z"
+        },
         {
           "sha": "b8dd08f4f77407b7f9cbcddd8b1cd37076f903b5",
           "date": "2026-12-16T08:43:36Z"
