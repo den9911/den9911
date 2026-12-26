@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "as_of": "2026-12-25",
-  "updated_at": "2026-12-25T18:51:42+00:00",
+  "as_of": "2026-12-26",
+  "updated_at": "2026-12-26T06:16:25+00:00",
   "window_days": 90,
   "repositories": {
     "caption-club": {
@@ -280,8 +280,12 @@
     },
     "crowd-decides": {
       "branch": "main",
-      "total_commits": 77,
+      "total_commits": 78,
       "commits": [
+        {
+          "sha": "4f910e4ad05cbee9d1f40e90d42939663a05c7e9",
+          "date": "2026-12-26T00:11:08Z"
+        },
         {
           "sha": "4dceba1d7a52f41ea5ccec2fa8b610e383395a44",
           "date": "2026-12-23T09:30:11Z"
@@ -1018,8 +1022,12 @@
     },
     "den9911": {
       "branch": "main",
-      "total_commits": 39,
+      "total_commits": 40,
       "commits": [
+        {
+          "sha": "31cc43772e72078020ad42747435d2638045452f",
+          "date": "2026-12-25T18:52:03Z"
+        },
         {
           "sha": "6e0d3f96461e2f060e4f1deeb4f0993cf7447c35",
           "date": "2026-12-25T06:31:14Z"
