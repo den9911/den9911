@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "as_of": "2026-12-27",
-  "updated_at": "2026-12-27T22:28:53+00:00",
+  "as_of": "2026-12-28",
+  "updated_at": "2026-12-28T06:59:37+00:00",
   "window_days": 90,
   "repositories": {
     "caption-club": {
@@ -394,9 +394,9 @@
       ]
     },
     "majority-vote": {
-      "head": "81b2e4383698fca27f24c2142a9201d9944aab25",
+      "head": "65fcca14f7bd61f9f1279b92f1b8fedafca816e2",
       "branch": "main",
-      "total_commits": 14,
+      "total_commits": 16,
       "files": [
         {
           "path": ".dockerignore",
@@ -696,7 +696,7 @@
         },
         {
           "path": "server/majority.mjs",
-          "size": 7139
+          "size": 7225
         },
         {
           "path": "server/project.mjs",
@@ -744,7 +744,7 @@
         },
         {
           "path": "tests/majority.test.mjs",
-          "size": 12141
+          "size": 13525
         },
         {
           "path": "tests/preferences.test.mjs",
@@ -768,6 +768,14 @@
         }
       ],
       "commits": [
+        {
+          "sha": "65fcca14f7bd61f9f1279b92f1b8fedafca816e2",
+          "date": "2026-12-27T07:00:35Z"
+        },
+        {
+          "sha": "b7540a43e318493da22ff1fc7b488afd55c1e3e4",
+          "date": "2026-12-27T07:00:29Z"
+        },
         {
           "sha": "81b2e4383698fca27f24c2142a9201d9944aab25",
           "date": "2026-12-24T07:07:00Z"
@@ -4511,9 +4519,9 @@
       ]
     },
     "den9911": {
-      "head": "52b27811f4af6c6213e09862be85aac672a3551d",
+      "head": "b25ef05f8ffaada665e666c293cc0c8a65919e84",
       "branch": "main",
-      "total_commits": 45,
+      "total_commits": 46,
       "files": [
         {
           "path": ".github/workflows/profile-visuals.yml",
@@ -4553,19 +4561,19 @@
         },
         {
           "path": "assets/profile/activity-en-dark.svg",
-          "size": 7075
+          "size": 7073
         },
         {
           "path": "assets/profile/activity-en-light.svg",
-          "size": 7075
+          "size": 7073
         },
         {
           "path": "assets/profile/activity-ru-dark.svg",
-          "size": 7245
+          "size": 7243
         },
         {
           "path": "assets/profile/activity-ru-light.svg",
-          "size": 7245
+          "size": 7243
         },
         {
           "path": "assets/profile/intro-en-dark.svg",
@@ -4661,7 +4669,7 @@
         },
         {
           "path": "docs/activity.json",
-          "size": 35656
+          "size": 35779
         },
         {
           "path": "docs/assets/DEVICON-LICENSE",
@@ -4981,7 +4989,7 @@
         },
         {
           "path": "profile/data.json",
-          "size": 126613
+          "size": 126736
         },
         {
           "path": "profile/refresh.py",
@@ -5005,6 +5013,10 @@
         }
       ],
       "commits": [
+        {
+          "sha": "b25ef05f8ffaada665e666c293cc0c8a65919e84",
+          "date": "2026-12-27T22:29:16Z"
+        },
         {
           "sha": "52b27811f4af6c6213e09862be85aac672a3551d",
           "date": "2026-12-27T13:40:53Z"
