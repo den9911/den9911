@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "as_of": "2026-12-31",
-  "updated_at": "2026-12-31T06:53:51+00:00",
+  "updated_at": "2026-12-31T20:00:00+00:00",
   "window_days": 90,
   "repositories": {
     "caption-club": {
@@ -56,8 +56,20 @@
     },
     "majority-vote": {
       "branch": "main",
-      "total_commits": 17,
+      "total_commits": 20,
       "commits": [
+        {
+          "sha": "3be4cda5009fd3cb45378ab2c7160a50ce0b8888",
+          "date": "2026-12-29T07:05:04Z"
+        },
+        {
+          "sha": "c020581413267caa795c3dedd784fcb5cd9cbe0d",
+          "date": "2026-12-29T07:02:42Z"
+        },
+        {
+          "sha": "60ac146ed7c1a579039bcfe227f3ed278ec263da",
+          "date": "2026-12-29T07:02:21Z"
+        },
         {
           "sha": "c18795e231a6502e2da57af9687807772250eba2",
           "date": "2026-12-28T07:00:12Z"
@@ -292,8 +304,24 @@
     },
     "crowd-decides": {
       "branch": "main",
-      "total_commits": 81,
+      "total_commits": 85,
       "commits": [
+        {
+          "sha": "12b4b6f81b1dfdb262db47de312a4f6a5ddc8dc5",
+          "date": "2026-12-31T11:29:52Z"
+        },
+        {
+          "sha": "3c8a0ef68e3908576ffd2713c895b4e20fb5b76e",
+          "date": "2026-12-31T11:28:09Z"
+        },
+        {
+          "sha": "a7e3c86627ef4c959d77d36dc96213e9a9344db6",
+          "date": "2026-12-31T11:26:06Z"
+        },
+        {
+          "sha": "5bf1a197ff4521cf74df9346b53b2ba13afd21e8",
+          "date": "2026-12-31T11:23:31Z"
+        },
         {
           "sha": "0bd36797d9258f621a52ea4ca459255c3659915e",
           "date": "2026-12-27T06:58:24Z"
@@ -1046,8 +1074,12 @@
     },
     "den9911": {
       "branch": "main",
-      "total_commits": 52,
+      "total_commits": 53,
       "commits": [
+        {
+          "sha": "bea582ded43ade0ffb6973790e6d44826f1f65b0",
+          "date": "2026-12-31T06:54:13Z"
+        },
         {
           "sha": "d7acf29e64194bd3be5d695486ea716da7c21582",
           "date": "2026-12-30T19:45:23Z"
